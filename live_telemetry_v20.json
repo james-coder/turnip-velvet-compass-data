@@ -3,18 +3,18 @@
     "available": true,
     "status": "available",
     "rule_name": "algo13_v20_context_selector_shadow",
-    "generated_at_utc": "2026-11-30T20:47:46.782610Z",
+    "generated_at_utc": "2026-12-01T20:47:42.856627Z",
     "source_commit": "8f842bb2c56d1aa8f23fb9f7f9baee143c7c6dd0",
     "source_tree_dirty": false,
     "source_summary_path": "artifacts/context_selector_shadow_replay_summary.json",
-    "source_summary_sha256": "d80b0ca5e29a730af37c05a10e32bf8578bef3557675f6981952907a3f0f50db",
+    "source_summary_sha256": "1886544961754dbf09c6d1d57b2d82a8b7e6b28072ab6ec21692571855107059",
     "source_decision_log_path": "artifacts/context_selector_shadow_decisions.jsonl",
-    "source_decision_log_sha256": "a2d6daad9981edbeec329eba62a11bb494a52c6984a6fe4f502c003687136c67",
+    "source_decision_log_sha256": "a27bd460c7f952e17892e6ba037aaf4c097beb58ac749da323764a9313be3efa",
     "dashboard_scope": "current_shadow_targets_plus_no_submit_replay",
     "source_live_log_path": "models/experiments/algo13_v20_context_selector_shadow/live_log.csv",
-    "source_live_log_sha256": "b5cce1f4696597991b527a142c37bc00ebe34d78c43907c5d76089158d2d018a",
+    "source_live_log_sha256": "e5e1ab1b3011679b4c050d0c8e7bee33ce4c892540c3dae0ddc848cfe3708e85",
     "source_signal_path": "signals/algo13_signal_v20_context_selector_shadow.csv",
-    "source_signal_sha256": "c77f472efb1f4b03c52ea450d8c9009bd9ea91b2a2af021f6897bd8209f04b37"
+    "source_signal_sha256": "4a98fdc38bc70c15c5368f9a8c88c7c2164e526de1ebd37081d1305a11d5de3b"
   },
   "shadow_metadata": {
     "strategy_id": "algo13_v20_context_selector_shadow",
@@ -78,7 +78,7 @@
     "strategy_promotion": false
   },
   "current_state": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "rule_name": "algo13_v20_context_selector_shadow",
     "weights": {
       "QQQ": 0.0,
@@ -87,8 +87,8 @@
       "TLT": 0.0,
       "GLD": 0.0
     },
-    "qqq_value": 0.908037,
-    "tqqq_value": 0.67951,
+    "qqq_value": 0.916375,
+    "tqqq_value": 0.697356,
     "weight_cash": 0.0,
     "sgov_return": 0.0,
     "tlt_return": 0.0,
@@ -99,13 +99,13 @@
     "v20_raw_selector_condition_met": false,
     "v20_selected_behavior_label": "v4_current_behavior",
     "v20_reason_codes": "not_standard_production",
-    "rv10": 0.484697714040136,
-    "qqq_20d_return": -0.0899572231386474,
-    "v20_parent_signal_date": "2026-11-27",
-    "v20_fallback_signal_date": "2026-11-30",
+    "rv10": 0.5126732021799955,
+    "qqq_20d_return": -0.0468363046532173,
+    "v20_parent_signal_date": "2026-11-30",
+    "v20_fallback_signal_date": "2026-12-01",
     "v20_current_v4_weights_hash": "7168ddef3cf8c9bf",
     "v20_shadow_weights_hash": "7168ddef3cf8c9bf",
-    "data_provenance_hash": "cbcf2ceb984a487189c7dba47b95c95b",
+    "data_provenance_hash": "8cd24bad762ec768645a992c4fe53af2",
     "strategy_version": "algo13_v20_context_selector_shadow_v1",
     "candidate_status": "shadow_paper_only_not_promoted",
     "no_submit": true,
@@ -120,53 +120,12 @@
   },
   "recent_activity": [
     {
-      "date": "2026-11-13",
-      "rule_name": "algo13_v20_context_selector_shadow",
-      "portfolio_return": 0.000298,
-      "algo13_value": 0.845813,
-      "qqq_value": 0.948348,
-      "tqqq_value": 0.802337,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_cash": 0.0,
-      "sgov_return": 0.0,
-      "tlt_return": 0.0,
-      "gld_return": 0.0,
-      "returns_available": false,
-      "current_v4_state": "Dynamic Mom60 Bunker",
-      "v20_selector_triggered": false,
-      "v20_raw_selector_condition_met": false,
-      "v20_selected_behavior_label": "v4_current_behavior",
-      "v20_reason_codes": "not_standard_production",
-      "rv10": 0.4392891816066199,
-      "qqq_20d_return": -0.0421386306001689,
-      "v20_parent_signal_date": "2026-11-13",
-      "v20_fallback_signal_date": "2026-11-16",
-      "v20_current_v4_weights_hash": "7168ddef3cf8c9bf",
-      "v20_shadow_weights_hash": "7168ddef3cf8c9bf",
-      "data_provenance_hash": "b3c00e9afcf177f4cfeabc796edee646",
-      "strategy_version": "algo13_v20_context_selector_shadow_v1",
-      "candidate_status": "shadow_paper_only_not_promoted",
-      "no_submit": true,
-      "paper_shadow_only": true,
-      "live_routing_enabled": false,
-      "paper_order_enabled": false,
-      "broker_api_calls": false,
-      "broker_orders_submitted": 0.0,
-      "live_trading": false,
-      "paper_orders": false,
-      "strategy_promotion": false
-    },
-    {
       "date": "2026-11-16",
       "rule_name": "algo13_v20_context_selector_shadow",
-      "portfolio_return": 0.000199,
-      "algo13_value": 0.845981,
-      "qqq_value": 0.923046,
-      "tqqq_value": 0.737655,
+      "portfolio_return": 0.0002,
+      "algo13_value": 0.842548,
+      "qqq_value": 0.921388,
+      "tqqq_value": 0.734182,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -204,10 +163,10 @@
     {
       "date": "2026-11-17",
       "rule_name": "algo13_v20_context_selector_shadow",
-      "portfolio_return": 9.9e-05,
-      "algo13_value": 0.846065,
-      "qqq_value": 0.91635,
-      "tqqq_value": 0.720684,
+      "portfolio_return": 0.0001,
+      "algo13_value": 0.842633,
+      "qqq_value": 0.914705,
+      "tqqq_value": 0.717292,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -245,10 +204,10 @@
     {
       "date": "2026-11-18",
       "rule_name": "algo13_v20_context_selector_shadow",
-      "portfolio_return": 9.9e-05,
-      "algo13_value": 0.846149,
-      "qqq_value": 0.919921,
-      "tqqq_value": 0.729448,
+      "portfolio_return": 0.0001,
+      "algo13_value": 0.842717,
+      "qqq_value": 0.918269,
+      "tqqq_value": 0.726014,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -286,10 +245,10 @@
     {
       "date": "2026-11-19",
       "rule_name": "algo13_v20_context_selector_shadow",
-      "portfolio_return": 9.9e-05,
-      "algo13_value": 0.846234,
-      "qqq_value": 0.899738,
-      "tqqq_value": 0.681736,
+      "portfolio_return": 0.0001,
+      "algo13_value": 0.842801,
+      "qqq_value": 0.898122,
+      "tqqq_value": 0.678527,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -327,10 +286,10 @@
     {
       "date": "2026-11-20",
       "rule_name": "algo13_v20_context_selector_shadow",
-      "portfolio_return": 0.000298,
-      "algo13_value": 0.846486,
-      "qqq_value": 0.8487,
-      "tqqq_value": 0.573098,
+      "portfolio_return": 0.000299,
+      "algo13_value": 0.843053,
+      "qqq_value": 0.847176,
+      "tqqq_value": 0.5704,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -369,9 +328,9 @@
       "date": "2026-11-23",
       "rule_name": "algo13_v20_context_selector_shadow",
       "portfolio_return": 0.0,
-      "algo13_value": 0.846486,
-      "qqq_value": 0.908093,
-      "tqqq_value": 0.682988,
+      "algo13_value": 0.843053,
+      "qqq_value": 0.906462,
+      "tqqq_value": 0.679773,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -410,9 +369,9 @@
       "date": "2026-11-24",
       "rule_name": "algo13_v20_context_selector_shadow",
       "portfolio_return": 0.000199,
-      "algo13_value": 0.846654,
-      "qqq_value": 0.890057,
-      "tqqq_value": 0.642509,
+      "algo13_value": 0.843221,
+      "qqq_value": 0.888459,
+      "tqqq_value": 0.639485,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -451,9 +410,9 @@
       "date": "2026-11-25",
       "rule_name": "algo13_v20_context_selector_shadow",
       "portfolio_return": 0.000199,
-      "algo13_value": 0.846822,
-      "qqq_value": 0.884241,
-      "tqqq_value": 0.629851,
+      "algo13_value": 0.843389,
+      "qqq_value": 0.882653,
+      "tqqq_value": 0.626886,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -492,10 +451,10 @@
     {
       "date": "2026-11-27",
       "rule_name": "algo13_v20_context_selector_shadow",
-      "portfolio_return": 0.000298,
-      "algo13_value": 0.847075,
-      "qqq_value": 0.908037,
-      "tqqq_value": 0.67951,
+      "portfolio_return": 0.000299,
+      "algo13_value": 0.843641,
+      "qqq_value": 0.906406,
+      "tqqq_value": 0.676312,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -529,74 +488,105 @@
       "live_trading": false,
       "paper_orders": false,
       "strategy_promotion": false
+    },
+    {
+      "date": "2026-11-30",
+      "rule_name": "algo13_v20_context_selector_shadow",
+      "portfolio_return": 0.0,
+      "algo13_value": 0.843641,
+      "qqq_value": 0.916375,
+      "tqqq_value": 0.697356,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 1.0,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_cash": 0.0,
+      "sgov_return": 0.0,
+      "tlt_return": 0.0,
+      "gld_return": 0.0,
+      "returns_available": false,
+      "current_v4_state": "Dynamic Mom60 Bunker",
+      "v20_selector_triggered": false,
+      "v20_raw_selector_condition_met": false,
+      "v20_selected_behavior_label": "v4_current_behavior",
+      "v20_reason_codes": "not_standard_production",
+      "rv10": 0.5126732021799955,
+      "qqq_20d_return": -0.0468363046532173,
+      "v20_parent_signal_date": "2026-11-30",
+      "v20_fallback_signal_date": "2026-12-01",
+      "v20_current_v4_weights_hash": "7168ddef3cf8c9bf",
+      "v20_shadow_weights_hash": "7168ddef3cf8c9bf",
+      "data_provenance_hash": "8cd24bad762ec768645a992c4fe53af2",
+      "strategy_version": "algo13_v20_context_selector_shadow_v1",
+      "candidate_status": "shadow_paper_only_not_promoted",
+      "no_submit": true,
+      "paper_shadow_only": true,
+      "live_routing_enabled": false,
+      "paper_order_enabled": false,
+      "broker_api_calls": false,
+      "broker_orders_submitted": 0.0,
+      "live_trading": false,
+      "paper_orders": false,
+      "strategy_promotion": false
     }
   ],
   "live_kpis": {
-    "deployment_date": "2026-09-03",
-    "current_date": "2026-11-27",
+    "deployment_date": "2026-09-04",
+    "current_date": "2026-11-30",
     "deployment_value": 1.0,
-    "current_value": 0.847075,
-    "oos_return_pct": -15.29,
+    "current_value": 0.843641,
+    "oos_return_pct": -15.64,
     "trading_days": 60
   },
   "live_equity_curve": [
     {
-      "date": "2026-09-03",
+      "date": "2026-09-04",
       "algo13_value": 1.0,
       "qqq_value": 1.0,
       "tqqq_value": 1.0
     },
     {
-      "date": "2026-09-04",
-      "algo13_value": 1.00408,
-      "qqq_value": 1.001799,
-      "tqqq_value": 1.004729,
-      "held_weights": {
-        "weight_tqqq": 0.85,
-        "weight_sgov": 0.15
-      }
-    },
-    {
       "date": "2026-09-08",
-      "algo13_value": 1.001161,
-      "qqq_value": 1.000962,
-      "tqqq_value": 1.001808,
+      "algo13_value": 0.997093,
+      "qqq_value": 0.999165,
+      "tqqq_value": 0.997093,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-09",
-      "algo13_value": 0.992681,
-      "qqq_value": 0.998103,
-      "tqqq_value": 0.993323,
+      "algo13_value": 0.988647,
+      "qqq_value": 0.99631,
+      "tqqq_value": 0.988647,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-10",
-      "algo13_value": 0.960292,
-      "qqq_value": 0.987488,
-      "tqqq_value": 0.960913,
+      "algo13_value": 0.956389,
+      "qqq_value": 0.985714,
+      "tqqq_value": 0.956389,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-11",
-      "algo13_value": 0.984758,
-      "qqq_value": 0.996122,
-      "tqqq_value": 0.985394,
+      "algo13_value": 0.980756,
+      "qqq_value": 0.994333,
+      "tqqq_value": 0.980756,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-14",
-      "algo13_value": 0.964685,
-      "qqq_value": 0.988172,
-      "tqqq_value": 0.961747,
+      "algo13_value": 0.960765,
+      "qqq_value": 0.986397,
+      "tqqq_value": 0.95722,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -604,18 +594,18 @@
     },
     {
       "date": "2026-09-15",
-      "algo13_value": 0.94557,
-      "qqq_value": 0.981713,
-      "tqqq_value": 0.94269,
+      "algo13_value": 0.941728,
+      "qqq_value": 0.97995,
+      "tqqq_value": 0.938253,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-16",
-      "algo13_value": 0.945954,
-      "qqq_value": 0.981965,
-      "tqqq_value": 0.943108,
+      "algo13_value": 0.94211,
+      "qqq_value": 0.980201,
+      "tqqq_value": 0.938668,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -623,9 +613,9 @@
     },
     {
       "date": "2026-09-17",
-      "algo13_value": 0.986764,
-      "qqq_value": 0.998954,
-      "tqqq_value": 0.990958,
+      "algo13_value": 0.982755,
+      "qqq_value": 0.99716,
+      "tqqq_value": 0.986294,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -633,9 +623,9 @@
     },
     {
       "date": "2026-09-18",
-      "algo13_value": 1.001644,
-      "qqq_value": 1.005273,
-      "tqqq_value": 1.008485,
+      "algo13_value": 0.997574,
+      "qqq_value": 1.003467,
+      "tqqq_value": 1.003738,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -643,198 +633,198 @@
     },
     {
       "date": "2026-09-21",
-      "algo13_value": 1.08813,
-      "qqq_value": 1.034244,
-      "tqqq_value": 1.095563,
+      "algo13_value": 1.083709,
+      "qqq_value": 1.032386,
+      "tqqq_value": 1.090406,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-22",
-      "algo13_value": 1.114518,
-      "qqq_value": 1.042599,
-      "tqqq_value": 1.122131,
+      "algo13_value": 1.10999,
+      "qqq_value": 1.040726,
+      "tqqq_value": 1.116849,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-23",
-      "algo13_value": 1.086749,
-      "qqq_value": 1.033881,
-      "tqqq_value": 1.094172,
+      "algo13_value": 1.082333,
+      "qqq_value": 1.032024,
+      "tqqq_value": 1.089021,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-24",
-      "algo13_value": 1.085644,
-      "qqq_value": 1.033728,
-      "tqqq_value": 1.093059,
+      "algo13_value": 1.081232,
+      "qqq_value": 1.031871,
+      "tqqq_value": 1.087914,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-25",
-      "algo13_value": 1.099736,
-      "qqq_value": 1.03847,
-      "tqqq_value": 1.107247,
+      "algo13_value": 1.095267,
+      "qqq_value": 1.036605,
+      "tqqq_value": 1.102035,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-28",
-      "algo13_value": 1.064367,
-      "qqq_value": 1.027353,
-      "tqqq_value": 1.071637,
+      "algo13_value": 1.060042,
+      "qqq_value": 1.025508,
+      "tqqq_value": 1.066593,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-29",
-      "algo13_value": 1.07017,
-      "qqq_value": 1.029306,
-      "tqqq_value": 1.077479,
+      "algo13_value": 1.065822,
+      "qqq_value": 1.027457,
+      "tqqq_value": 1.072408,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-09-30",
-      "algo13_value": 1.078045,
-      "qqq_value": 1.031872,
-      "tqqq_value": 1.085408,
+      "algo13_value": 1.073664,
+      "qqq_value": 1.030019,
+      "tqqq_value": 1.080299,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-01",
-      "algo13_value": 1.087716,
-      "qqq_value": 1.035025,
-      "tqqq_value": 1.095145,
+      "algo13_value": 1.083296,
+      "qqq_value": 1.033166,
+      "tqqq_value": 1.08999,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-02",
-      "algo13_value": 1.119216,
-      "qqq_value": 1.045556,
-      "tqqq_value": 1.12686,
+      "algo13_value": 1.114668,
+      "qqq_value": 1.043678,
+      "tqqq_value": 1.121556,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-05",
-      "algo13_value": 1.148367,
-      "qqq_value": 1.05479,
-      "tqqq_value": 1.156211,
+      "algo13_value": 1.143701,
+      "qqq_value": 1.052895,
+      "tqqq_value": 1.150768,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-06",
-      "algo13_value": 1.163979,
-      "qqq_value": 1.059616,
-      "tqqq_value": 1.171929,
+      "algo13_value": 1.159249,
+      "qqq_value": 1.057713,
+      "tqqq_value": 1.166413,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-07",
-      "algo13_value": 1.155275,
-      "qqq_value": 1.056924,
-      "tqqq_value": 1.163166,
+      "algo13_value": 1.150581,
+      "qqq_value": 1.055026,
+      "tqqq_value": 1.157691,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-08",
-      "algo13_value": 1.10844,
-      "qqq_value": 1.042766,
-      "tqqq_value": 1.116011,
+      "algo13_value": 1.103936,
+      "qqq_value": 1.040893,
+      "tqqq_value": 1.110757,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-09",
-      "algo13_value": 1.122946,
-      "qqq_value": 1.047913,
-      "tqqq_value": 1.130616,
+      "algo13_value": 1.118383,
+      "qqq_value": 1.046031,
+      "tqqq_value": 1.125294,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-12",
-      "algo13_value": 1.099874,
-      "qqq_value": 1.040618,
-      "tqqq_value": 1.107386,
+      "algo13_value": 1.095405,
+      "qqq_value": 1.038749,
+      "tqqq_value": 1.102174,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-13",
-      "algo13_value": 1.088821,
-      "qqq_value": 1.037173,
-      "tqqq_value": 1.096258,
+      "algo13_value": 1.084397,
+      "qqq_value": 1.03531,
+      "tqqq_value": 1.091098,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-14",
-      "algo13_value": 1.024025,
-      "qqq_value": 1.01678,
-      "tqqq_value": 1.03102,
+      "algo13_value": 1.019864,
+      "qqq_value": 1.014954,
+      "tqqq_value": 1.026166,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-15",
-      "algo13_value": 1.01988,
-      "qqq_value": 1.015455,
-      "tqqq_value": 1.026847,
+      "algo13_value": 1.015736,
+      "qqq_value": 1.013631,
+      "tqqq_value": 1.022013,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-16",
-      "algo13_value": 0.942374,
-      "qqq_value": 0.990069,
-      "tqqq_value": 0.948811,
+      "algo13_value": 0.938545,
+      "qqq_value": 0.98829,
+      "tqqq_value": 0.944344,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-19",
-      "algo13_value": 0.975946,
-      "qqq_value": 1.002009,
-      "tqqq_value": 0.982612,
+      "algo13_value": 0.971981,
+      "qqq_value": 1.000209,
+      "tqqq_value": 0.977987,
       "held_weights": {
         "weight_tqqq": 1.0
       }
     },
     {
       "date": "2026-10-20",
-      "algo13_value": 0.973274,
-      "qqq_value": 1.00099,
-      "tqqq_value": 0.979413,
+      "algo13_value": 0.96932,
+      "qqq_value": 0.999192,
+      "tqqq_value": 0.974803,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -842,9 +832,9 @@
     },
     {
       "date": "2026-10-21",
-      "algo13_value": 0.999138,
-      "qqq_value": 1.011549,
-      "tqqq_value": 1.010015,
+      "algo13_value": 0.995078,
+      "qqq_value": 1.009733,
+      "tqqq_value": 1.005261,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -852,9 +842,9 @@
     },
     {
       "date": "2026-10-22",
-      "algo13_value": 0.926738,
-      "qqq_value": 0.982634,
-      "tqqq_value": 0.923912,
+      "algo13_value": 0.922973,
+      "qqq_value": 0.980869,
+      "tqqq_value": 0.919563,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -862,9 +852,9 @@
     },
     {
       "date": "2026-10-23",
-      "algo13_value": 0.925252,
-      "qqq_value": 0.982536,
-      "tqqq_value": 0.922103,
+      "algo13_value": 0.921492,
+      "qqq_value": 0.980772,
+      "tqqq_value": 0.917763,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -872,9 +862,9 @@
     },
     {
       "date": "2026-10-26",
-      "algo13_value": 0.950654,
-      "qqq_value": 0.993416,
-      "tqqq_value": 0.951871,
+      "algo13_value": 0.946792,
+      "qqq_value": 0.991632,
+      "tqqq_value": 0.94739,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -882,9 +872,9 @@
     },
     {
       "date": "2026-10-27",
-      "algo13_value": 0.981489,
-      "qqq_value": 1.00604,
-      "tqqq_value": 0.988176,
+      "algo13_value": 0.977501,
+      "qqq_value": 1.004233,
+      "tqqq_value": 0.983525,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -892,9 +882,9 @@
     },
     {
       "date": "2026-10-28",
-      "algo13_value": 0.99702,
-      "qqq_value": 1.012121,
-      "tqqq_value": 1.006538,
+      "algo13_value": 0.992969,
+      "qqq_value": 1.010303,
+      "tqqq_value": 1.0018,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -902,9 +892,9 @@
     },
     {
       "date": "2026-10-29",
-      "algo13_value": 0.960728,
-      "qqq_value": 0.997796,
-      "tqqq_value": 0.963416,
+      "algo13_value": 0.956825,
+      "qqq_value": 0.996004,
+      "tqqq_value": 0.958881,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -912,9 +902,9 @@
     },
     {
       "date": "2026-10-30",
-      "algo13_value": 0.875275,
-      "qqq_value": 0.963134,
-      "tqqq_value": 0.862568,
+      "algo13_value": 0.871719,
+      "qqq_value": 0.961404,
+      "tqqq_value": 0.858508,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -922,9 +912,9 @@
     },
     {
       "date": "2026-11-02",
-      "algo13_value": 0.84472,
-      "qqq_value": 0.950022,
-      "tqqq_value": 0.827097,
+      "algo13_value": 0.841288,
+      "qqq_value": 0.948316,
+      "tqqq_value": 0.823204,
       "held_weights": {
         "weight_tqqq": 0.85,
         "weight_sgov": 0.15
@@ -932,153 +922,153 @@
     },
     {
       "date": "2026-11-03",
-      "algo13_value": 0.844804,
-      "qqq_value": 0.955867,
-      "tqqq_value": 0.842259,
+      "algo13_value": 0.841372,
+      "qqq_value": 0.95415,
+      "tqqq_value": 0.838294,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-04",
-      "algo13_value": 0.844888,
-      "qqq_value": 0.96517,
-      "tqqq_value": 0.865767,
+      "algo13_value": 0.841456,
+      "qqq_value": 0.963437,
+      "tqqq_value": 0.861692,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-05",
-      "algo13_value": 0.844888,
-      "qqq_value": 0.902541,
-      "tqqq_value": 0.701975,
+      "algo13_value": 0.841456,
+      "qqq_value": 0.90092,
+      "tqqq_value": 0.698671,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-06",
-      "algo13_value": 0.845224,
-      "qqq_value": 0.915165,
-      "tqqq_value": 0.726805,
+      "algo13_value": 0.841792,
+      "qqq_value": 0.913521,
+      "tqqq_value": 0.723384,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-09",
-      "algo13_value": 0.845308,
-      "qqq_value": 0.947595,
-      "tqqq_value": 0.800946,
+      "algo13_value": 0.841876,
+      "qqq_value": 0.945893,
+      "tqqq_value": 0.797176,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-10",
-      "algo13_value": 0.845561,
-      "qqq_value": 0.941193,
-      "tqqq_value": 0.786758,
+      "algo13_value": 0.842128,
+      "qqq_value": 0.939502,
+      "tqqq_value": 0.783054,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-11",
-      "algo13_value": 0.845477,
-      "qqq_value": 0.962981,
-      "tqqq_value": 0.840729,
+      "algo13_value": 0.842044,
+      "qqq_value": 0.961251,
+      "tqqq_value": 0.836771,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-12",
-      "algo13_value": 0.845561,
-      "qqq_value": 0.959898,
-      "tqqq_value": 0.832939,
+      "algo13_value": 0.842128,
+      "qqq_value": 0.958174,
+      "tqqq_value": 0.829018,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-13",
-      "algo13_value": 0.845813,
-      "qqq_value": 0.948348,
-      "tqqq_value": 0.802337,
+      "algo13_value": 0.84238,
+      "qqq_value": 0.946645,
+      "tqqq_value": 0.79856,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-16",
-      "algo13_value": 0.845981,
-      "qqq_value": 0.923046,
-      "tqqq_value": 0.737655,
+      "algo13_value": 0.842548,
+      "qqq_value": 0.921388,
+      "tqqq_value": 0.734182,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-17",
-      "algo13_value": 0.846065,
-      "qqq_value": 0.91635,
-      "tqqq_value": 0.720684,
+      "algo13_value": 0.842633,
+      "qqq_value": 0.914705,
+      "tqqq_value": 0.717292,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-18",
-      "algo13_value": 0.846149,
-      "qqq_value": 0.919921,
-      "tqqq_value": 0.729448,
+      "algo13_value": 0.842717,
+      "qqq_value": 0.918269,
+      "tqqq_value": 0.726014,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-19",
-      "algo13_value": 0.846234,
-      "qqq_value": 0.899738,
-      "tqqq_value": 0.681736,
+      "algo13_value": 0.842801,
+      "qqq_value": 0.898122,
+      "tqqq_value": 0.678527,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-20",
-      "algo13_value": 0.846486,
-      "qqq_value": 0.8487,
-      "tqqq_value": 0.573098,
+      "algo13_value": 0.843053,
+      "qqq_value": 0.847176,
+      "tqqq_value": 0.5704,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-23",
-      "algo13_value": 0.846486,
-      "qqq_value": 0.908093,
-      "tqqq_value": 0.682988,
+      "algo13_value": 0.843053,
+      "qqq_value": 0.906462,
+      "tqqq_value": 0.679773,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-24",
-      "algo13_value": 0.846654,
-      "qqq_value": 0.890057,
-      "tqqq_value": 0.642509,
+      "algo13_value": 0.843221,
+      "qqq_value": 0.888459,
+      "tqqq_value": 0.639485,
       "held_weights": {
         "weight_sgov": 1.0
       }
     },
     {
       "date": "2026-11-25",
-      "algo13_value": 0.846822,
-      "qqq_value": 0.884241,
-      "tqqq_value": 0.629851,
+      "algo13_value": 0.843389,
+      "qqq_value": 0.882653,
+      "tqqq_value": 0.626886,
       "reconstructed": true,
       "held_weights": {
         "weight_sgov": 1.0
@@ -1086,9 +1076,18 @@
     },
     {
       "date": "2026-11-27",
-      "algo13_value": 0.847075,
-      "qqq_value": 0.908037,
-      "tqqq_value": 0.67951,
+      "algo13_value": 0.843641,
+      "qqq_value": 0.906406,
+      "tqqq_value": 0.676312,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
+    },
+    {
+      "date": "2026-11-30",
+      "algo13_value": 0.843641,
+      "qqq_value": 0.916375,
+      "tqqq_value": 0.697356,
       "held_weights": {
         "weight_sgov": 1.0
       }
@@ -1103,15 +1102,15 @@
     "note": "This dashboard payload reports V20 no-submit shadow targets and replay evidence only."
   },
   "audit_status": {
-    "generated_at_utc": "2026-11-30T20:47:45.392682+00:00",
-    "generated_at_local": "2026-11-30T15:47:45.392682-05:00",
+    "generated_at_utc": "2026-12-01T20:47:41.452949+00:00",
+    "generated_at_local": "2026-12-01T15:47:41.452949-05:00",
     "market_timezone": "America/New_York",
     "staleness_cutoff_time_et": "17:30:00",
-    "panel_latest_date": "2026-11-27",
-    "expected_completed_daily_date": "2026-11-27",
-    "oldest_current_daily_date": "2026-11-27",
-    "signal_date": "2026-11-27",
-    "telemetry_current_date": "2026-11-27",
+    "panel_latest_date": "2026-11-30",
+    "expected_completed_daily_date": "2026-11-30",
+    "oldest_current_daily_date": "2026-11-30",
+    "signal_date": "2026-11-30",
+    "telemetry_current_date": "2026-11-30",
     "freshness_status": "current",
     "causality_status": "prior_weight_verified",
     "causality_residual": 0.0,

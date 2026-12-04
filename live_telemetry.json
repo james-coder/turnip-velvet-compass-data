@@ -1,22 +1,22 @@
 {
   "live_kpis": {
     "deployment_date": "2026-04-14",
-    "current_date": "2026-12-03",
+    "current_date": "2026-12-04",
     "deployment_value": 1.0,
-    "current_value": 0.918921,
-    "oos_return_pct": -8.11,
-    "trading_days": 163
+    "current_value": 0.919208,
+    "oos_return_pct": -8.08,
+    "trading_days": 164
   },
   "current_state": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "rule_name": "algo13_v3_master",
     "weights": {
       "QQQ": 0.0,
       "TQQQ": 0.0,
       "SGOV": 1.0
     },
-    "qqq_value": 1.07088,
-    "tqqq_value": 1.006771,
+    "qqq_value": 1.040828,
+    "tqqq_value": 0.921211,
     "v3_state": "Deep Bunker",
     "dist_brake": true,
     "vxn_brake": false,
@@ -24,7 +24,7 @@
     "weight_cash": 0.0,
     "zombie_apocalypse": false,
     "zombie_sgov_dd": 0.0,
-    "zombie_sgov_rv21": 0.0019317407860399,
+    "zombie_sgov_rv21": 0.0019316889311319,
     "v4_state": null,
     "bunker_pick": null,
     "hy_oas_z": null,
@@ -36,34 +36,6 @@
     "row_source": "live"
   },
   "recent_activity": [
-    {
-      "date": "2026-11-19",
-      "rule_name": "algo13_v3_master",
-      "portfolio_return": 0.0001,
-      "algo13_value": 0.917594,
-      "qqq_value": 1.028346,
-      "tqqq_value": 0.921587,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "v3_state": "Deep Bunker",
-      "dist_brake": true,
-      "vxn_brake": false,
-      "credit_ok": true,
-      "weight_cash": 0.0,
-      "zombie_apocalypse": false,
-      "zombie_sgov_dd": 0.0,
-      "zombie_sgov_rv21": 0.0019888036497802,
-      "v4_state": null,
-      "bunker_pick": null,
-      "hy_oas_z": null,
-      "vxn_upper_band": null,
-      "rv10": null,
-      "ret10": null,
-      "standard_target_vol": null,
-      "overdrive_target_vol": null,
-      "row_source": "live"
-    },
     {
       "date": "2026-11-20",
       "rule_name": "algo13_v3_master",
@@ -294,10 +266,10 @@
     {
       "date": "2026-12-03",
       "rule_name": "algo13_v3_master",
-      "portfolio_return": 0.000149,
-      "algo13_value": 0.918921,
-      "qqq_value": 1.07088,
-      "tqqq_value": 1.006771,
+      "portfolio_return": 0.000199,
+      "algo13_value": 0.918966,
+      "qqq_value": 1.071581,
+      "tqqq_value": 1.009214,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -309,6 +281,34 @@
       "zombie_apocalypse": false,
       "zombie_sgov_dd": 0.0,
       "zombie_sgov_rv21": 0.0019317407860399,
+      "v4_state": null,
+      "bunker_pick": null,
+      "hy_oas_z": null,
+      "vxn_upper_band": null,
+      "rv10": null,
+      "ret10": null,
+      "standard_target_vol": null,
+      "overdrive_target_vol": null,
+      "row_source": "live"
+    },
+    {
+      "date": "2026-12-04",
+      "rule_name": "algo13_v3_master",
+      "portfolio_return": 0.000263,
+      "algo13_value": 0.919208,
+      "qqq_value": 1.040828,
+      "tqqq_value": 0.921211,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 1.0,
+      "v3_state": "Deep Bunker",
+      "dist_brake": true,
+      "vxn_brake": false,
+      "credit_ok": true,
+      "weight_cash": 0.0,
+      "zombie_apocalypse": false,
+      "zombie_sgov_dd": 0.0,
+      "zombie_sgov_rv21": 0.0019316889311319,
       "v4_state": null,
       "bunker_pick": null,
       "hy_oas_z": null,
@@ -1847,9 +1847,18 @@
     },
     {
       "date": "2026-12-03",
-      "algo13_value": 0.918921,
-      "qqq_value": 1.07088,
-      "tqqq_value": 1.006771,
+      "algo13_value": 0.918966,
+      "qqq_value": 1.071581,
+      "tqqq_value": 1.009214,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "algo13_value": 0.919208,
+      "qqq_value": 1.040828,
+      "tqqq_value": 0.921211,
       "provisional": true,
       "held_weights": {
         "weight_sgov": 1.0
@@ -1877,7 +1886,7 @@
       "2026-11-27"
     ],
     "provisional_dates": [
-      "2026-12-03"
+      "2026-12-04"
     ],
     "unpriced_dates": [],
     "held_weights": "per live_equity_curve date: the sleeve weights held over that session (the ones that earn its close-to-close return; zero sleeves omitted, any unallocated remainder shown as weight_cash, which earns 0); absent where they are not in the source (nothing held yet on the first curve date)",

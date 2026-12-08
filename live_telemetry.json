@@ -1,22 +1,22 @@
 {
   "live_kpis": {
     "deployment_date": "2026-04-14",
-    "current_date": "2026-12-07",
+    "current_date": "2026-12-08",
     "deployment_value": 1.0,
-    "current_value": 0.919287,
-    "oos_return_pct": -8.07,
-    "trading_days": 165
+    "current_value": 0.919378,
+    "oos_return_pct": -8.06,
+    "trading_days": 166
   },
   "current_state": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "rule_name": "algo13_v3_master",
     "weights": {
       "QQQ": 0.0,
       "TQQQ": 0.0,
       "SGOV": 1.0
     },
-    "qqq_value": 1.025173,
-    "tqqq_value": 0.879278,
+    "qqq_value": 1.036237,
+    "tqqq_value": 0.907907,
     "v3_state": "Deep Bunker",
     "dist_brake": true,
     "vxn_brake": false,
@@ -36,34 +36,6 @@
     "row_source": "live"
   },
   "recent_activity": [
-    {
-      "date": "2026-11-23",
-      "rule_name": "algo13_v3_master",
-      "portfolio_return": 0.0,
-      "algo13_value": 0.917868,
-      "qqq_value": 1.037895,
-      "tqqq_value": 0.923279,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "v3_state": "Deep Bunker",
-      "dist_brake": true,
-      "vxn_brake": true,
-      "credit_ok": true,
-      "weight_cash": 0.0,
-      "zombie_apocalypse": false,
-      "zombie_sgov_dd": 0.0,
-      "zombie_sgov_rv21": 0.0019713266495449,
-      "v4_state": null,
-      "bunker_pick": null,
-      "hy_oas_z": null,
-      "vxn_upper_band": null,
-      "rv10": null,
-      "ret10": null,
-      "standard_target_vol": null,
-      "overdrive_target_vol": null,
-      "row_source": "live"
-    },
     {
       "date": "2026-11-24",
       "rule_name": "algo13_v3_master",
@@ -294,10 +266,38 @@
     {
       "date": "2026-12-07",
       "rule_name": "algo13_v3_master",
-      "portfolio_return": 5e-05,
-      "algo13_value": 0.919287,
-      "qqq_value": 1.025173,
-      "tqqq_value": 0.879278,
+      "portfolio_return": 0.0,
+      "algo13_value": 0.919241,
+      "qqq_value": 1.026943,
+      "tqqq_value": 0.884167,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 1.0,
+      "v3_state": "Deep Bunker",
+      "dist_brake": true,
+      "vxn_brake": false,
+      "credit_ok": true,
+      "weight_cash": 0.0,
+      "zombie_apocalypse": false,
+      "zombie_sgov_dd": 0.0,
+      "zombie_sgov_rv21": 0.0019835728996512,
+      "v4_state": null,
+      "bunker_pick": null,
+      "hy_oas_z": null,
+      "vxn_upper_band": null,
+      "rv10": null,
+      "ret10": null,
+      "standard_target_vol": null,
+      "overdrive_target_vol": null,
+      "row_source": "live"
+    },
+    {
+      "date": "2026-12-08",
+      "rule_name": "algo13_v3_master",
+      "portfolio_return": 0.000149,
+      "algo13_value": 0.919378,
+      "qqq_value": 1.036237,
+      "tqqq_value": 0.907907,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -1865,9 +1865,18 @@
     },
     {
       "date": "2026-12-07",
-      "algo13_value": 0.919287,
-      "qqq_value": 1.025173,
-      "tqqq_value": 0.879278,
+      "algo13_value": 0.919241,
+      "qqq_value": 1.026943,
+      "tqqq_value": 0.884167,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
+    },
+    {
+      "date": "2026-12-08",
+      "algo13_value": 0.919378,
+      "qqq_value": 1.036237,
+      "tqqq_value": 0.907907,
       "provisional": true,
       "held_weights": {
         "weight_sgov": 1.0
@@ -1895,7 +1904,7 @@
       "2026-11-27"
     ],
     "provisional_dates": [
-      "2026-12-07"
+      "2026-12-08"
     ],
     "unpriced_dates": [],
     "held_weights": "per live_equity_curve date: the sleeve weights held over that session (the ones that earn its close-to-close return; zero sleeves omitted, any unallocated remainder shown as weight_cash, which earns 0); absent where they are not in the source (nothing held yet on the first curve date)",

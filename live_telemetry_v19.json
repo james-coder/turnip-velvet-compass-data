@@ -2171,10 +2171,10 @@
     "live_shadow_min_rebalances": 10
   },
   "planned": {
-    "status": "executed",
-    "session_date": "2026-12-07",
-    "computed_at": "2026-12-07T09:50:21-05:00",
-    "data_through": "2026-12-04",
+    "status": "planned",
+    "session_date": "2026-12-08",
+    "computed_at": "2026-12-07T20:30:19-05:00",
+    "data_through": "2026-12-07",
     "clock": "next_session",
     "target_weights": {
       "CASH": 0.0,
@@ -2194,19 +2194,8 @@
       "TLT": 0.0,
       "TQQQ": 0.0
     },
-    "held_as_of": "2026-12-03",
+    "held_as_of": "2026-12-04",
     "expected_change": false,
-    "state": "Dynamic Mom60 Bunker",
-    "executed_weights": {
-      "QQQ": 0.0,
-      "TQQQ": 0.0,
-      "SGOV": 1.0,
-      "TLT": 0.0,
-      "GLD": 0.0,
-      "QID": 0.0,
-      "CASH": 0.0
-    },
-    "matches_planned": true,
-    "max_abs_diff": 0.0
+    "state": "Dynamic Mom60 Bunker"
   }
 }

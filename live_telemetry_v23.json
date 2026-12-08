@@ -1,14 +1,14 @@
 {
   "live_kpis": {
     "deployment_date": "2026-07-02",
-    "current_date": "2026-12-04",
+    "current_date": "2026-12-07",
     "deployment_value": 1.0,
-    "current_value": 0.835053,
-    "oos_return_pct": -16.49,
-    "trading_days": 109
+    "current_value": 0.830066,
+    "oos_return_pct": -16.99,
+    "trading_days": 110
   },
   "current_state": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "rule_name": "algo13_v23_shadow",
     "weights": {
       "QQQ": 0.0,
@@ -18,8 +18,8 @@
       "GLD": 0.0,
       "DBMF": 1.0
     },
-    "qqq_value": 0.919296,
-    "tqqq_value": 0.674635,
+    "qqq_value": 0.904897,
+    "tqqq_value": 0.642262,
     "weight_cash": 0.0,
     "v3_state": null,
     "v4_state": "Dynamic Mom60 Bunker",
@@ -27,62 +27,25 @@
     "vxn_brake": false,
     "credit_ok": true,
     "bunker_pick": "DBMF",
-    "hy_oas_z": 1.4992624622181892,
-    "vxn_upper_band": 36.11081566239128,
-    "rv10": 0.5141649917597554,
-    "ret10": 0.0145262309314151,
+    "hy_oas_z": 1.7017490007884604,
+    "vxn_upper_band": 36.27420583141263,
+    "rv10": 0.425613563891885,
+    "ret10": 0.0586901142246691,
     "standard_target_vol": 0.25,
     "overdrive_target_vol": 0.35,
     "zombie_apocalypse": false,
     "zombie_sgov_dd": 0.0,
-    "zombie_sgov_rv21": 0.0019316889311319,
+    "zombie_sgov_rv21": 0.0019835728996512,
     "shock_guard_enabled": true,
     "shock_trigger": false,
     "shock_cooldown_active": false,
     "shock_action": "target",
-    "shock_strategy_return": -0.0077954474586841,
+    "shock_strategy_return": -0.0059710873664362,
     "shock_target_tqqq": 0.0,
     "weight_dbmf": 1.0,
     "row_source": "live"
   },
   "recent_activity": [
-    {
-      "date": "2026-11-20",
-      "rule_name": "algo13_v23_shadow",
-      "portfolio_return": -0.011006,
-      "algo13_value": 0.825343,
-      "qqq_value": 0.854733,
-      "tqqq_value": 0.562765,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 0.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_dbmf": 1.0,
-      "weight_cash": 0.0,
-      "v3_state": null,
-      "v4_state": "Dynamic Mom60 Bunker",
-      "dist_brake": true,
-      "vxn_brake": true,
-      "credit_ok": true,
-      "bunker_pick": "DBMF",
-      "hy_oas_z": 1.7199048958830117,
-      "vxn_upper_band": 33.90715939029529,
-      "rv10": 0.3872582086215986,
-      "ret10": -0.0726261240664533,
-      "standard_target_vol": 0.2318434689833866,
-      "overdrive_target_vol": 0.3245808565767413,
-      "zombie_apocalypse": false,
-      "zombie_sgov_dd": 0.0,
-      "zombie_sgov_rv21": 0.0019889034841408,
-      "shock_guard_enabled": true,
-      "shock_trigger": false,
-      "shock_cooldown_active": false,
-      "shock_action": "target",
-      "shock_strategy_return": -0.0110062893081761,
-      "shock_target_tqqq": 0.0,
-      "row_source": "live"
-    },
     {
       "date": "2026-11-23",
       "rule_name": "algo13_v23_shadow",
@@ -416,6 +379,43 @@
       "shock_cooldown_active": false,
       "shock_action": "target",
       "shock_strategy_return": -0.0077954474586841,
+      "shock_target_tqqq": 0.0,
+      "row_source": "live"
+    },
+    {
+      "date": "2026-12-07",
+      "rule_name": "algo13_v23_shadow",
+      "portfolio_return": -0.005971,
+      "algo13_value": 0.830066,
+      "qqq_value": 0.904897,
+      "tqqq_value": 0.642262,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 0.0,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_dbmf": 1.0,
+      "weight_cash": 0.0,
+      "v3_state": null,
+      "v4_state": "Dynamic Mom60 Bunker",
+      "dist_brake": true,
+      "vxn_brake": false,
+      "credit_ok": true,
+      "bunker_pick": "DBMF",
+      "hy_oas_z": 1.7017490007884604,
+      "vxn_upper_band": 36.27420583141263,
+      "rv10": 0.425613563891885,
+      "ret10": 0.0586901142246691,
+      "standard_target_vol": 0.25,
+      "overdrive_target_vol": 0.35,
+      "zombie_apocalypse": false,
+      "zombie_sgov_dd": 0.0,
+      "zombie_sgov_rv21": 0.0019835728996512,
+      "shock_guard_enabled": true,
+      "shock_trigger": false,
+      "shock_cooldown_active": false,
+      "shock_action": "target",
+      "shock_strategy_return": -0.0059710873664362,
       "shock_target_tqqq": 0.0,
       "row_source": "live"
     }
@@ -1451,6 +1451,15 @@
       "held_weights": {
         "weight_dbmf": 1.0
       }
+    },
+    {
+      "date": "2026-12-07",
+      "algo13_value": 0.830066,
+      "qqq_value": 0.904897,
+      "tqqq_value": 0.642262,
+      "held_weights": {
+        "weight_dbmf": 1.0
+      }
     }
   ],
   "live_curve_metadata": {
@@ -1487,34 +1496,34 @@
     "sleeves": {
       "TLT": {
         "available": true,
-        "asof": "2026-12-04",
-        "mom60": 0.008897,
+        "asof": "2026-12-07",
+        "mom60": 0.009263,
         "trend_ok": false
       },
       "GLD": {
         "available": true,
-        "asof": "2026-12-04",
-        "mom60": -0.12476,
+        "asof": "2026-12-07",
+        "mom60": -0.131379,
         "trend_ok": false
       },
       "DBMF": {
         "available": true,
-        "asof": "2026-12-04",
-        "mom60": 0.001259,
+        "asof": "2026-12-07",
+        "mom60": -0.006907,
         "trend_ok": true
       },
       "KMLM": {
         "available": true,
-        "asof": "2026-12-04",
-        "mom60": -0.064288,
-        "trend_ok": true
+        "asof": "2026-12-07",
+        "mom60": -0.065785,
+        "trend_ok": false
       }
     },
     "displacement_flag": false,
     "note": ""
   },
   "planned": {
-    "status": "planned",
+    "status": "executed",
     "session_date": "2026-12-08",
     "computed_at": "2026-12-08T09:50:17-05:00",
     "data_through": "2026-12-07",
@@ -1539,6 +1548,17 @@
     },
     "held_as_of": "2026-12-04",
     "expected_change": false,
-    "state": "Dynamic Mom60 Bunker"
+    "state": "Dynamic Mom60 Bunker",
+    "executed_weights": {
+      "QQQ": 0.0,
+      "TQQQ": 0.0,
+      "SGOV": 0.0,
+      "TLT": 0.0,
+      "GLD": 0.0,
+      "DBMF": 1.0,
+      "CASH": 0.0
+    },
+    "matches_planned": true,
+    "max_abs_diff": 0.0
   }
 }

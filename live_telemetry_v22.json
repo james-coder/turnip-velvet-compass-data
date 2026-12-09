@@ -1,14 +1,14 @@
 {
   "live_kpis": {
     "deployment_date": "2026-06-29",
-    "current_date": "2026-12-07",
+    "current_date": "2026-12-08",
     "deployment_value": 1.0,
-    "current_value": 0.752773,
-    "oos_return_pct": -24.72,
-    "trading_days": 113
+    "current_value": 0.752923,
+    "oos_return_pct": -24.71,
+    "trading_days": 114
   },
   "current_state": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "rule_name": "algo13_v22_shadow",
     "weights": {
       "QQQ": 0.0,
@@ -18,8 +18,8 @@
       "IEF": 0.0,
       "SHV": 0.0
     },
-    "qqq_value": 0.890548,
-    "tqqq_value": 0.610332,
+    "qqq_value": 0.898248,
+    "tqqq_value": 0.625519,
     "weight_ief": 0.0,
     "weight_shv": 0.0,
     "v22_mode": "ml",
@@ -27,23 +27,6 @@
     "v22_alerts": ""
   },
   "recent_activity": [
-    {
-      "date": "2026-11-23",
-      "rule_name": "algo13_v22_shadow",
-      "portfolio_return": 0.0,
-      "algo13_value": 0.751649,
-      "qqq_value": 0.900046,
-      "tqqq_value": 0.637331,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "weight_gld": 0.0,
-      "weight_ief": 0.0,
-      "weight_shv": 0.0,
-      "v22_mode": "ml",
-      "v22_exposure": 0.0,
-      "v22_alerts": ""
-    },
     {
       "date": "2026-11-24",
       "rule_name": "algo13_v22_shadow",
@@ -187,6 +170,23 @@
       "algo13_value": 0.752773,
       "qqq_value": 0.890548,
       "tqqq_value": 0.610332,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 1.0,
+      "weight_gld": 0.0,
+      "weight_ief": 0.0,
+      "weight_shv": 0.0,
+      "v22_mode": "ml",
+      "v22_exposure": 0.0,
+      "v22_alerts": ""
+    },
+    {
+      "date": "2026-12-08",
+      "rule_name": "algo13_v22_shadow",
+      "portfolio_return": 0.000199,
+      "algo13_value": 0.752923,
+      "qqq_value": 0.898248,
+      "tqqq_value": 0.625519,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -1275,6 +1275,15 @@
       "held_weights": {
         "weight_sgov": 1.0
       }
+    },
+    {
+      "date": "2026-12-08",
+      "algo13_value": 0.752923,
+      "qqq_value": 0.898248,
+      "tqqq_value": 0.625519,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
     }
   ],
   "live_curve_metadata": {
@@ -1303,7 +1312,7 @@
     }
   },
   "planned": {
-    "status": "planned",
+    "status": "executed",
     "session_date": "2026-12-09",
     "computed_at": "2026-12-09T09:50:18-05:00",
     "data_through": "2026-12-08",
@@ -1324,6 +1333,17 @@
     },
     "held_as_of": "2026-12-07",
     "expected_change": false,
-    "state": "ml"
+    "state": "ml",
+    "executed_weights": {
+      "QQQ": 0.0,
+      "TQQQ": 0.0,
+      "SGOV": 1.0,
+      "GLD": 0.0,
+      "IEF": 0.0,
+      "SHV": 0.0,
+      "CASH": 0.0
+    },
+    "matches_planned": true,
+    "max_abs_diff": 0.0
   }
 }

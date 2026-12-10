@@ -1989,7 +1989,7 @@
   "planned": {
     "status": "planned",
     "session_date": "2026-12-10",
-    "computed_at": "2026-12-09T20:30:19-05:00",
+    "computed_at": "2026-12-10T09:50:17-05:00",
     "data_through": "2026-12-09",
     "clock": "next_session",
     "target_weights": {

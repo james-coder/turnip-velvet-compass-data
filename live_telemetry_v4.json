@@ -1,14 +1,14 @@
 {
   "live_kpis": {
     "deployment_date": "2026-04-21",
-    "current_date": "2026-12-09",
+    "current_date": "2026-12-10",
     "deployment_value": 1.0,
-    "current_value": 1.159598,
-    "oos_return_pct": 15.96,
-    "trading_days": 162
+    "current_value": 1.159714,
+    "oos_return_pct": 15.97,
+    "trading_days": 163
   },
   "current_state": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "rule_name": "algo13_v4_master",
     "weights": {
       "QQQ": 0.0,
@@ -17,8 +17,8 @@
       "TLT": 0.0,
       "GLD": 0.0
     },
-    "qqq_value": 1.016704,
-    "tqqq_value": 0.859342,
+    "qqq_value": 0.983902,
+    "tqqq_value": 0.776417,
     "weight_cash": 0.0,
     "v3_state": null,
     "v4_state": "Dynamic Mom60 Bunker",
@@ -26,63 +26,24 @@
     "vxn_brake": false,
     "credit_ok": true,
     "bunker_pick": "SGOV",
-    "hy_oas_z": 1.8313717052551868,
-    "vxn_upper_band": 36.40619646712372,
-    "rv10": 0.2414196721503859,
-    "ret10": 0.0244319072245728,
-    "standard_target_vol": 0.25,
-    "overdrive_target_vol": 0.35,
+    "hy_oas_z": 1.821509461024342,
+    "vxn_upper_band": 36.64025623868453,
+    "rv10": 0.2916398285937765,
+    "ret10": -0.0020980234410737,
+    "standard_target_vol": 0.2494754941397315,
+    "overdrive_target_vol": 0.3492656917956241,
     "zombie_apocalypse": false,
     "zombie_sgov_dd": 0.0,
-    "zombie_sgov_rv21": 0.0018023992367612,
+    "zombie_sgov_rv21": 0.0018674290427935,
     "shock_guard_enabled": true,
     "shock_trigger": false,
     "shock_cooldown_active": false,
     "shock_action": "target",
-    "shock_strategy_return": 0.0,
+    "shock_strategy_return": 9.951238929262196e-05,
     "shock_target_tqqq": 0.0,
     "row_source": "live"
   },
   "recent_activity": [
-    {
-      "date": "2026-11-25",
-      "rule_name": "algo13_v4_master",
-      "portfolio_return": 0.000199,
-      "algo13_value": 1.158098,
-      "qqq_value": 0.985971,
-      "tqqq_value": 0.792162,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_cash": 0.0,
-      "v3_state": null,
-      "v4_state": null,
-      "dist_brake": null,
-      "vxn_brake": null,
-      "credit_ok": null,
-      "bunker_pick": null,
-      "hy_oas_z": null,
-      "vxn_upper_band": null,
-      "rv10": null,
-      "ret10": null,
-      "standard_target_vol": null,
-      "overdrive_target_vol": null,
-      "zombie_apocalypse": null,
-      "zombie_sgov_dd": null,
-      "zombie_sgov_rv21": null,
-      "shock_guard_enabled": null,
-      "shock_trigger": null,
-      "shock_cooldown_active": null,
-      "shock_action": null,
-      "shock_strategy_return": null,
-      "shock_target_tqqq": null,
-      "row_source": null,
-      "reconstructed": true,
-      "reconstructed_reason": "early_close_no_live_run",
-      "reconstructed_note": "No decision was logged for this session: its run was due on 2026-11-27, an NYSE early-close day (13:00 ET close). The 15:45 ET run stands down after an early close, and no early-close run reached live execution that day. Weights are carried from the 2026-11-24 decision."
-    },
     {
       "date": "2026-11-27",
       "rule_name": "algo13_v4_master",
@@ -404,6 +365,42 @@
       "shock_cooldown_active": false,
       "shock_action": "target",
       "shock_strategy_return": 0.0,
+      "shock_target_tqqq": 0.0,
+      "row_source": "live"
+    },
+    {
+      "date": "2026-12-10",
+      "rule_name": "algo13_v4_master",
+      "portfolio_return": 0.0001,
+      "algo13_value": 1.159714,
+      "qqq_value": 0.983902,
+      "tqqq_value": 0.776417,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 1.0,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_cash": 0.0,
+      "v3_state": null,
+      "v4_state": "Dynamic Mom60 Bunker",
+      "dist_brake": true,
+      "vxn_brake": false,
+      "credit_ok": true,
+      "bunker_pick": "SGOV",
+      "hy_oas_z": 1.821509461024342,
+      "vxn_upper_band": 36.64025623868453,
+      "rv10": 0.2916398285937765,
+      "ret10": -0.0020980234410737,
+      "standard_target_vol": 0.2494754941397315,
+      "overdrive_target_vol": 0.3492656917956241,
+      "zombie_apocalypse": false,
+      "zombie_sgov_dd": 0.0,
+      "zombie_sgov_rv21": 0.0018674290427935,
+      "shock_guard_enabled": true,
+      "shock_trigger": false,
+      "shock_cooldown_active": false,
+      "shock_action": "target",
+      "shock_strategy_return": 9.951238929262196e-05,
       "shock_target_tqqq": 0.0,
       "row_source": "live"
     }
@@ -1930,6 +1927,15 @@
       "held_weights": {
         "weight_sgov": 1.0
       }
+    },
+    {
+      "date": "2026-12-10",
+      "algo13_value": 1.159714,
+      "qqq_value": 0.983902,
+      "tqqq_value": 0.776417,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
     }
   ],
   "live_curve_metadata": {
@@ -1968,15 +1974,15 @@
     }
   },
   "audit_status": {
-    "generated_at_utc": "2026-12-10T20:47:00.036397+00:00",
-    "generated_at_local": "2026-12-10T15:47:00.036397-05:00",
+    "generated_at_utc": "2026-12-11T20:48:34.461874+00:00",
+    "generated_at_local": "2026-12-11T15:48:34.461874-05:00",
     "market_timezone": "America/New_York",
     "staleness_cutoff_time_et": "17:30:00",
-    "panel_latest_date": "2026-12-09",
-    "expected_completed_daily_date": "2026-12-09",
-    "oldest_current_daily_date": "2026-12-09",
-    "signal_date": "2026-12-09",
-    "telemetry_current_date": "2026-12-09",
+    "panel_latest_date": "2026-12-10",
+    "expected_completed_daily_date": "2026-12-10",
+    "oldest_current_daily_date": "2026-12-10",
+    "signal_date": "2026-12-10",
+    "telemetry_current_date": "2026-12-10",
     "freshness_status": "current",
     "causality_status": "prior_weight_verified",
     "causality_residual": 0.0,
@@ -1986,7 +1992,7 @@
     "warnings": []
   },
   "planned": {
-    "status": "planned",
+    "status": "executed",
     "session_date": "2026-12-11",
     "computed_at": "2026-12-11T09:50:20-05:00",
     "data_through": "2026-12-10",
@@ -2009,6 +2015,16 @@
     },
     "held_as_of": "2026-12-09",
     "expected_change": false,
-    "state": "Dynamic Mom60 Bunker"
+    "state": "Dynamic Mom60 Bunker",
+    "executed_weights": {
+      "QQQ": 0.0,
+      "TQQQ": 0.0,
+      "SGOV": 1.0,
+      "TLT": 0.0,
+      "GLD": 0.0,
+      "CASH": 0.0
+    },
+    "matches_planned": true,
+    "max_abs_diff": 0.0
   }
 }

@@ -1644,44 +1644,5 @@
       "qqq_value": 7.114757,
       "tqqq_value": 36.393211
     }
-  },
-  "planned": {
-    "status": "executed",
-    "session_date": "2026-12-11",
-    "computed_at": "2026-12-11T09:50:20-05:00",
-    "data_through": "2026-12-10",
-    "clock": "next_session",
-    "target_weights": {
-      "CASH": 0.0,
-      "GLD": 0.0,
-      "QQQ": 0.0,
-      "SGOV": 0.0,
-      "TLT": 0.0,
-      "TQQQ": 0.0,
-      "UUP": 1.0
-    },
-    "held_weights": {
-      "CASH": 0.0,
-      "GLD": 0.0,
-      "QQQ": 0.0,
-      "SGOV": 0.0,
-      "TLT": 0.0,
-      "TQQQ": 0.0,
-      "UUP": 1.0
-    },
-    "held_as_of": "2026-12-09",
-    "expected_change": false,
-    "state": "Dynamic Mom60 Bunker",
-    "executed_weights": {
-      "QQQ": 0.0,
-      "TQQQ": 0.0,
-      "SGOV": 0.0,
-      "TLT": 0.0,
-      "GLD": 0.0,
-      "UUP": 1.0,
-      "CASH": 0.0
-    },
-    "matches_planned": true,
-    "max_abs_diff": 0.0
   }
 }

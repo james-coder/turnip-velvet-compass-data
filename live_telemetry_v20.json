@@ -3,13 +3,13 @@
     "available": true,
     "status": "available",
     "rule_name": "algo13_v20_context_selector_shadow",
-    "generated_at_utc": "2026-12-11T20:49:26.200266Z",
+    "generated_at_utc": "2026-12-14T20:46:58.043135Z",
     "source_commit": "f614348374410975d7be91ed65eda5efb379943f",
     "source_tree_dirty": false,
     "source_summary_path": "artifacts/context_selector_shadow_replay_summary.json",
-    "source_summary_sha256": "8b6e53832395de87fdff0ae0be349295334fe695db468b2ed5fbea56b6da0bb1",
+    "source_summary_sha256": "3fb01230c5a0e78d7b21c39d2e7d98d5ff7d49e704913157b3ba63265b4a0f42",
     "source_decision_log_path": "artifacts/context_selector_shadow_decisions.jsonl",
-    "source_decision_log_sha256": "34398629f04cc09986fa763008ee895bd3acdf5e614f779d4bb8643fe3856b62",
+    "source_decision_log_sha256": "309c4725392561705dc0fac359c7c96c2028c76a6670af5fdface3fd941b8317",
     "dashboard_scope": "current_shadow_targets_plus_no_submit_replay",
     "source_live_log_path": "models/experiments/algo13_v20_context_selector_shadow/live_log.csv",
     "source_live_log_sha256": "56fe401087a6010c551ea6e20498cb0684801f08342d2a62c291031ada8a608a",
@@ -1098,21 +1098,23 @@
     "note": "This dashboard payload reports V20 no-submit shadow targets and replay evidence only."
   },
   "audit_status": {
-    "generated_at_utc": "2026-12-11T20:49:24.740155+00:00",
-    "generated_at_local": "2026-12-11T15:49:24.740155-05:00",
+    "generated_at_utc": "2026-12-14T20:46:56.561865+00:00",
+    "generated_at_local": "2026-12-14T15:46:56.561865-05:00",
     "market_timezone": "America/New_York",
     "staleness_cutoff_time_et": "17:30:00",
     "panel_latest_date": "2026-12-10",
-    "expected_completed_daily_date": "2026-12-10",
-    "oldest_current_daily_date": "2026-12-10",
+    "expected_completed_daily_date": "2026-12-11",
+    "oldest_current_daily_date": "2026-12-11",
     "signal_date": "2026-12-10",
     "telemetry_current_date": "2026-12-10",
-    "freshness_status": "current",
+    "freshness_status": "stale",
     "causality_status": "prior_weight_verified",
     "causality_residual": 0.0,
     "weights_sum": 1.0,
     "source_commit": "f614348374410975d7be91ed65eda5efb379943f",
     "source_tree_dirty": false,
-    "warnings": []
+    "warnings": [
+      "V20 context selector telemetry is stale for expected completed daily date 2026-12-11: panel_latest_date=2026-12-10, signal_date=2026-12-10, telemetry_current_date=2026-12-10"
+    ]
   }
 }

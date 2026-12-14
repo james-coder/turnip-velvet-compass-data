@@ -1332,7 +1332,7 @@
   "planned": {
     "status": "planned",
     "session_date": "2026-12-14",
-    "computed_at": "2026-12-11T20:30:21-05:00",
+    "computed_at": "2026-12-14T09:50:20-05:00",
     "data_through": "2026-12-11",
     "clock": "next_session",
     "target_weights": {

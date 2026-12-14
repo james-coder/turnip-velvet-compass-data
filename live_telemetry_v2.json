@@ -3,8 +3,8 @@
     "deployment_date": "2025-12-26",
     "current_date": "2026-12-11",
     "deployment_value": 1.0,
-    "current_value": 0.859312,
-    "oos_return_pct": -14.07,
+    "current_value": 0.859354,
+    "oos_return_pct": -14.06,
     "trading_days": 242
   },
   "current_state": {
@@ -15,8 +15,8 @@
       "TQQQ": 0.0,
       "SGOV": 1.0
     },
-    "qqq_value": 1.02784,
-    "tqqq_value": 0.83006,
+    "qqq_value": 1.030236,
+    "tqqq_value": 0.835061,
     "weight_cash": 0.0,
     "v3_state": null,
     "dist_brake": false,
@@ -291,10 +291,10 @@
     {
       "date": "2026-12-11",
       "rule_name": "algo13_v2_no_hy",
-      "portfolio_return": 0.000448,
-      "algo13_value": 0.859312,
-      "qqq_value": 1.02784,
-      "tqqq_value": 0.83006,
+      "portfolio_return": 0.000498,
+      "algo13_value": 0.859354,
+      "qqq_value": 1.030236,
+      "tqqq_value": 0.835061,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -314,8 +314,7 @@
       "ret10": null,
       "standard_target_vol": null,
       "overdrive_target_vol": null,
-      "row_source": "live",
-      "provisional": true
+      "row_source": "live"
     }
   ],
   "live_equity_curve": [
@@ -2689,10 +2688,9 @@
     },
     {
       "date": "2026-12-11",
-      "algo13_value": 0.859312,
-      "qqq_value": 1.02784,
-      "tqqq_value": 0.83006,
-      "provisional": true,
+      "algo13_value": 0.859354,
+      "qqq_value": 1.030236,
+      "tqqq_value": 0.835061,
       "held_weights": {
         "weight_sgov": 1.0
       }
@@ -2718,9 +2716,7 @@
       "2026-04-24",
       "2026-11-27"
     ],
-    "provisional_dates": [
-      "2026-12-11"
-    ],
+    "provisional_dates": [],
     "unpriced_dates": [],
     "held_weights": "per live_equity_curve date: the sleeve weights held over that session (the ones that earn its close-to-close return; zero sleeves omitted, any unallocated remainder shown as weight_cash, which earns 0); absent where they are not in the source (nothing held yet on the first curve date)",
     "pre_execution_log_dates_omitted": [

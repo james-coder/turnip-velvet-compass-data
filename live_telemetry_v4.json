@@ -1974,21 +1974,23 @@
     }
   },
   "audit_status": {
-    "generated_at_utc": "2026-12-11T20:48:34.461874+00:00",
-    "generated_at_local": "2026-12-11T15:48:34.461874-05:00",
+    "generated_at_utc": "2026-12-14T20:46:04.506075+00:00",
+    "generated_at_local": "2026-12-14T15:46:04.506075-05:00",
     "market_timezone": "America/New_York",
     "staleness_cutoff_time_et": "17:30:00",
     "panel_latest_date": "2026-12-10",
-    "expected_completed_daily_date": "2026-12-10",
-    "oldest_current_daily_date": "2026-12-10",
+    "expected_completed_daily_date": "2026-12-11",
+    "oldest_current_daily_date": "2026-12-11",
     "signal_date": "2026-12-10",
     "telemetry_current_date": "2026-12-10",
-    "freshness_status": "current",
+    "freshness_status": "stale",
     "causality_status": "prior_weight_verified",
     "causality_residual": 0.0,
     "weights_sum": 1.0,
     "source_commit": "f614348374410975d7be91ed65eda5efb379943f",
     "source_tree_dirty": false,
-    "warnings": []
+    "warnings": [
+      "V4 telemetry is stale for expected completed daily date 2026-12-11: panel_latest_date=2026-12-10, signal_date=2026-12-10, telemetry_current_date=2026-12-10"
+    ]
   }
 }

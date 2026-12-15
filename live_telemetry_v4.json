@@ -1,14 +1,14 @@
 {
   "live_kpis": {
     "deployment_date": "2026-04-21",
-    "current_date": "2026-12-10",
+    "current_date": "2026-12-14",
     "deployment_value": 1.0,
-    "current_value": 1.159714,
-    "oos_return_pct": 15.97,
-    "trading_days": 163
+    "current_value": 1.160406,
+    "oos_return_pct": 16.04,
+    "trading_days": 165
   },
   "current_state": {
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "rule_name": "algo13_v4_master",
     "weights": {
       "QQQ": 0.0,
@@ -17,8 +17,8 @@
       "TLT": 0.0,
       "GLD": 0.0
     },
-    "qqq_value": 0.983902,
-    "tqqq_value": 0.776417,
+    "qqq_value": 0.982658,
+    "tqqq_value": 0.770819,
     "weight_cash": 0.0,
     "v3_state": null,
     "v4_state": "Dynamic Mom60 Bunker",
@@ -41,81 +41,11 @@
     "shock_action": "target",
     "shock_strategy_return": 9.951238929262196e-05,
     "shock_target_tqqq": 0.0,
-    "row_source": "live"
+    "row_source": "live",
+    "reconstructed": true,
+    "decision_date": "2026-12-10"
   },
   "recent_activity": [
-    {
-      "date": "2026-11-27",
-      "rule_name": "algo13_v4_master",
-      "portfolio_return": 0.000299,
-      "algo13_value": 1.158444,
-      "qqq_value": 1.012505,
-      "tqqq_value": 0.854619,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_cash": 0.0,
-      "v3_state": null,
-      "v4_state": "Dynamic Mom60 Bunker",
-      "dist_brake": true,
-      "vxn_brake": false,
-      "credit_ok": false,
-      "bunker_pick": "SGOV",
-      "hy_oas_z": 2.4260370271460534,
-      "vxn_upper_band": 35.88554950210876,
-      "rv10": 0.5126732021799955,
-      "ret10": -0.054027347893689,
-      "standard_target_vol": 0.2364931630265777,
-      "overdrive_target_vol": 0.3310904282372088,
-      "zombie_apocalypse": false,
-      "zombie_sgov_dd": 0.0,
-      "zombie_sgov_rv21": 0.0018608731350599,
-      "shock_guard_enabled": true,
-      "shock_trigger": false,
-      "shock_cooldown_active": false,
-      "shock_action": "target",
-      "shock_strategy_return": 0.0002979737783073,
-      "shock_target_tqqq": 0.0,
-      "row_source": "live"
-    },
-    {
-      "date": "2026-11-30",
-      "rule_name": "algo13_v4_master",
-      "portfolio_return": 0.0,
-      "algo13_value": 1.158444,
-      "qqq_value": 1.023641,
-      "tqqq_value": 0.881211,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_cash": 0.0,
-      "v3_state": null,
-      "v4_state": "Dynamic Mom60 Bunker",
-      "dist_brake": true,
-      "vxn_brake": false,
-      "credit_ok": false,
-      "bunker_pick": "SGOV",
-      "hy_oas_z": 2.137992733989813,
-      "vxn_upper_band": 35.99119213373961,
-      "rv10": 0.5164580051843923,
-      "ret10": -0.0319757607848328,
-      "standard_target_vol": 0.2420060598037917,
-      "overdrive_target_vol": 0.3388084837253085,
-      "zombie_apocalypse": false,
-      "zombie_sgov_dd": 0.0,
-      "zombie_sgov_rv21": 0.0019233649881443,
-      "shock_guard_enabled": true,
-      "shock_trigger": false,
-      "shock_cooldown_active": false,
-      "shock_action": "target",
-      "shock_strategy_return": 0.0,
-      "shock_target_tqqq": 0.0,
-      "row_source": "live"
-    },
     {
       "date": "2026-12-01",
       "rule_name": "algo13_v4_master",
@@ -403,6 +333,84 @@
       "shock_strategy_return": 9.951238929262196e-05,
       "shock_target_tqqq": 0.0,
       "row_source": "live"
+    },
+    {
+      "date": "2026-12-11",
+      "rule_name": "algo13_v4_master",
+      "portfolio_return": 0.000498,
+      "algo13_value": 1.160291,
+      "qqq_value": 0.996298,
+      "tqqq_value": 0.803359,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 1.0,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_cash": 0.0,
+      "v3_state": null,
+      "v4_state": null,
+      "dist_brake": null,
+      "vxn_brake": null,
+      "credit_ok": null,
+      "bunker_pick": null,
+      "hy_oas_z": null,
+      "vxn_upper_band": null,
+      "rv10": null,
+      "ret10": null,
+      "standard_target_vol": null,
+      "overdrive_target_vol": null,
+      "zombie_apocalypse": null,
+      "zombie_sgov_dd": null,
+      "zombie_sgov_rv21": null,
+      "shock_guard_enabled": null,
+      "shock_trigger": null,
+      "shock_cooldown_active": null,
+      "shock_action": null,
+      "shock_strategy_return": null,
+      "shock_target_tqqq": null,
+      "row_source": null,
+      "reconstructed": true,
+      "reconstructed_reason": "no_decision_logged",
+      "reconstructed_note": "No decision was logged for this session: the run due on 2026-12-14 did not write one (cause not recorded; see that day's run log). Weights are carried from the 2026-12-10 decision."
+    },
+    {
+      "date": "2026-12-14",
+      "rule_name": "algo13_v4_master",
+      "portfolio_return": 9.9e-05,
+      "algo13_value": 1.160406,
+      "qqq_value": 0.982658,
+      "tqqq_value": 0.770819,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 1.0,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_cash": 0.0,
+      "v3_state": null,
+      "v4_state": null,
+      "dist_brake": null,
+      "vxn_brake": null,
+      "credit_ok": null,
+      "bunker_pick": null,
+      "hy_oas_z": null,
+      "vxn_upper_band": null,
+      "rv10": null,
+      "ret10": null,
+      "standard_target_vol": null,
+      "overdrive_target_vol": null,
+      "zombie_apocalypse": null,
+      "zombie_sgov_dd": null,
+      "zombie_sgov_rv21": null,
+      "shock_guard_enabled": null,
+      "shock_trigger": null,
+      "shock_cooldown_active": null,
+      "shock_action": null,
+      "shock_strategy_return": null,
+      "shock_target_tqqq": null,
+      "row_source": null,
+      "reconstructed": true,
+      "reconstructed_reason": "awaiting_decision",
+      "reconstructed_note": "Closing mark using carried weights. The 2026-12-15 decision is still pending."
     }
   ],
   "live_equity_curve": [
@@ -1936,6 +1944,26 @@
       "held_weights": {
         "weight_sgov": 1.0
       }
+    },
+    {
+      "date": "2026-12-11",
+      "algo13_value": 1.160291,
+      "qqq_value": 0.996298,
+      "tqqq_value": 0.803359,
+      "reconstructed": true,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "algo13_value": 1.160406,
+      "qqq_value": 0.982658,
+      "tqqq_value": 0.770819,
+      "reconstructed": true,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
     }
   ],
   "live_curve_metadata": {
@@ -1950,7 +1978,9 @@
     "start_value": "1.0 at the close of the first executed decision (first curve date)",
     "benchmarks": "QQQ/TQQQ buy-and-hold on the same daily close panel, 1.0 on the first curve date",
     "reconstructed_dates": [
-      "2026-11-25"
+      "2026-11-25",
+      "2026-12-11",
+      "2026-12-14"
     ],
     "provisional_dates": [],
     "unpriced_dates": [],
@@ -1959,7 +1989,9 @@
       "2026-04-20"
     ],
     "reconstructed_reasons": {
-      "2026-11-25": "early_close_no_live_run"
+      "2026-11-25": "early_close_no_live_run",
+      "2026-12-11": "no_decision_logged",
+      "2026-12-14": "awaiting_decision"
     },
     "backfilled_log_dates": [
       "2026-04-23",
@@ -1974,23 +2006,24 @@
     }
   },
   "audit_status": {
-    "generated_at_utc": "2026-12-14T20:46:04.506075+00:00",
-    "generated_at_local": "2026-12-14T15:46:04.506075-05:00",
+    "generated_at_utc": "2026-12-15T14:48:40.529332+00:00",
+    "generated_at_local": "2026-12-15T09:48:40.529332-05:00",
     "market_timezone": "America/New_York",
     "staleness_cutoff_time_et": "17:30:00",
     "panel_latest_date": "2026-12-10",
-    "expected_completed_daily_date": "2026-12-11",
-    "oldest_current_daily_date": "2026-12-11",
+    "expected_completed_daily_date": "2026-12-14",
+    "oldest_current_daily_date": "2026-12-14",
     "signal_date": "2026-12-10",
-    "telemetry_current_date": "2026-12-10",
+    "telemetry_current_date": "2026-12-14",
     "freshness_status": "stale",
     "causality_status": "prior_weight_verified",
     "causality_residual": 0.0,
     "weights_sum": 1.0,
-    "source_commit": "f614348374410975d7be91ed65eda5efb379943f",
+    "source_commit": "961d5f5b81826113b2ea5fa53b5781e332a5f3a2",
     "source_tree_dirty": false,
     "warnings": [
-      "V4 telemetry is stale for expected completed daily date 2026-12-11: panel_latest_date=2026-12-10, signal_date=2026-12-10, telemetry_current_date=2026-12-10"
+      "V4 telemetry is stale for expected completed daily date 2026-12-14: panel_latest_date=2026-12-10, signal_date=2026-12-10",
+      "Closing prices through 2026-12-14 use carried weights. The latest logged decision is dated 2026-12-10. No new trade is implied."
     ]
   },
   "planned": {

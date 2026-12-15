@@ -2611,5 +2611,31 @@
       }
     ],
     "ledger_path": "artifacts/algo13_v16_execution_shadow_ledger.csv"
+  },
+  "planned": {
+    "status": "planned",
+    "session_date": "2026-12-15",
+    "computed_at": "2026-12-14T20:30:21-05:00",
+    "data_through": "2026-12-14",
+    "clock": "next_session",
+    "target_weights": {
+      "CASH": 0.0,
+      "GLD": 0.0,
+      "QQQ": 0.0,
+      "SGOV": 0.0,
+      "TLT": 1.0,
+      "TQQQ": 0.0
+    },
+    "held_weights": {
+      "CASH": 0.0,
+      "GLD": 0.0,
+      "QQQ": 0.0,
+      "SGOV": 1.0,
+      "TLT": 0.0,
+      "TQQQ": 0.0
+    },
+    "held_as_of": "2026-12-10",
+    "expected_change": true,
+    "state": "Dynamic Mom60 Bunker"
   }
 }

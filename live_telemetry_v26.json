@@ -785,5 +785,31 @@
     "v26_minus_v4_pp_first_episodes": null,
     "note": "not yet evaluable",
     "rule": "closed if V26 is behind V4 after the shadow's first 12 RSI exits (registered 2026-09-25)"
+  },
+  "planned": {
+    "status": "planned",
+    "session_date": "2026-12-15",
+    "computed_at": "2026-12-14T20:30:21-05:00",
+    "data_through": "2026-12-14",
+    "clock": "next_session",
+    "target_weights": {
+      "CASH": 0.0,
+      "GLD": 0.0,
+      "QQQ": 0.0,
+      "SGOV": 0.0,
+      "TLT": 1.0,
+      "TQQQ": 0.0
+    },
+    "held_weights": {
+      "CASH": 0.0,
+      "GLD": 0.0,
+      "QQQ": 0.0,
+      "SGOV": 1.0,
+      "TLT": 0.0,
+      "TQQQ": 0.0
+    },
+    "held_as_of": "2026-12-10",
+    "expected_change": true,
+    "state": "Dynamic Mom60 Bunker"
   }
 }

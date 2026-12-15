@@ -1,82 +1,36 @@
 {
   "live_kpis": {
     "deployment_date": "2026-09-24",
-    "current_date": "2026-12-10",
+    "current_date": "2026-12-14",
     "deployment_value": 1.0,
-    "current_value": 0.814597,
-    "oos_return_pct": -18.54,
-    "trading_days": 55
+    "current_value": 0.815083,
+    "oos_return_pct": -18.49,
+    "trading_days": 57
   },
   "current_state": {
-    "date": "2026-12-10",
+    "date": "2026-12-14",
     "rule_name": "algo13_v26_rsi_exit_shadow",
     "weights": {
       "QQQ": 0.0,
       "TQQQ": 0.0,
-      "SGOV": 1.0,
-      "TLT": 0.0,
+      "SGOV": 0.0,
+      "TLT": 1.0,
       "GLD": 0.0
     },
-    "qqq_value": 0.853596,
-    "tqqq_value": 0.564775,
+    "qqq_value": 0.852517,
+    "tqqq_value": 0.560702,
     "weight_cash": 0.0,
     "v4_state": "Dynamic Mom60 Bunker",
     "v4_tqqq_target": 0.0,
-    "v26_rsi10": 36.85634563319768,
+    "v26_rsi10": 37.6009611046477,
     "v26_exit_active": false,
     "v26_event": "",
-    "v26_days_since_trigger": 134,
-    "v4_paper_value": 0.8145965723967168,
+    "v26_days_since_trigger": 136,
+    "v4_paper_value": 0.8150828987085953,
     "v26_vs_v4_pct": 0.0,
     "row_backfilled": false
   },
   "recent_activity": [
-    {
-      "date": "2026-11-27",
-      "rule_name": "algo13_v26_rsi_exit_shadow",
-      "portfolio_return": 0.000298,
-      "algo13_value": 0.813705,
-      "qqq_value": 0.87841,
-      "tqqq_value": 0.621659,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_cash": 0.0,
-      "v4_state": "Dynamic Mom60 Bunker",
-      "v4_tqqq_target": 0.0,
-      "v26_rsi10": 42.12861953143174,
-      "v26_exit_active": false,
-      "v26_event": "",
-      "v26_days_since_trigger": 125,
-      "v4_paper_value": 0.8137049741582728,
-      "v26_vs_v4_pct": 0.0,
-      "row_backfilled": false
-    },
-    {
-      "date": "2026-11-30",
-      "rule_name": "algo13_v26_rsi_exit_shadow",
-      "portfolio_return": 0.0,
-      "algo13_value": 0.813705,
-      "qqq_value": 0.888072,
-      "tqqq_value": 0.641003,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_cash": 0.0,
-      "v4_state": "Dynamic Mom60 Bunker",
-      "v4_tqqq_target": 0.0,
-      "v26_rsi10": 44.87831333347281,
-      "v26_exit_active": false,
-      "v26_event": "",
-      "v26_days_since_trigger": 126,
-      "v4_paper_value": 0.8137049741582728,
-      "v26_vs_v4_pct": 0.0,
-      "row_backfilled": false
-    },
     {
       "date": "2026-12-01",
       "rule_name": "algo13_v26_rsi_exit_shadow",
@@ -258,6 +212,52 @@
       "v26_event": "",
       "v26_days_since_trigger": 134,
       "v4_paper_value": 0.8145965723967168,
+      "v26_vs_v4_pct": 0.0,
+      "row_backfilled": false
+    },
+    {
+      "date": "2026-12-11",
+      "rule_name": "algo13_v26_rsi_exit_shadow",
+      "portfolio_return": 0.000498,
+      "algo13_value": 0.815002,
+      "qqq_value": 0.86435,
+      "tqqq_value": 0.584373,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 1.0,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_cash": 0.0,
+      "v4_state": "Dynamic Mom60 Bunker",
+      "v4_tqqq_target": 0.0,
+      "v26_rsi10": 40.56334911122404,
+      "v26_exit_active": false,
+      "v26_event": "",
+      "v26_days_since_trigger": 135,
+      "v4_paper_value": 0.8150018443232823,
+      "v26_vs_v4_pct": 0.0,
+      "row_backfilled": true
+    },
+    {
+      "date": "2026-12-14",
+      "rule_name": "algo13_v26_rsi_exit_shadow",
+      "portfolio_return": 9.9e-05,
+      "algo13_value": 0.815083,
+      "qqq_value": 0.852517,
+      "tqqq_value": 0.560702,
+      "weight_qqq": 0.0,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 0.0,
+      "weight_tlt": 1.0,
+      "weight_gld": 0.0,
+      "weight_cash": 0.0,
+      "v4_state": "Dynamic Mom60 Bunker",
+      "v4_tqqq_target": 0.0,
+      "v26_rsi10": 37.6009611046477,
+      "v26_exit_active": false,
+      "v26_event": "",
+      "v26_days_since_trigger": 136,
+      "v4_paper_value": 0.8150828987085953,
       "v26_vs_v4_pct": 0.0,
       "row_backfilled": false
     }
@@ -763,6 +763,24 @@
       "held_weights": {
         "weight_sgov": 1.0
       }
+    },
+    {
+      "date": "2026-12-11",
+      "algo13_value": 0.815002,
+      "qqq_value": 0.86435,
+      "tqqq_value": 0.584373,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
+    },
+    {
+      "date": "2026-12-14",
+      "algo13_value": 0.815083,
+      "qqq_value": 0.852517,
+      "tqqq_value": 0.560702,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
     }
   ],
   "live_curve_metadata": {
@@ -787,7 +805,7 @@
     "rule": "closed if V26 is behind V4 after the shadow's first 12 RSI exits (registered 2026-09-25)"
   },
   "planned": {
-    "status": "planned",
+    "status": "executed",
     "session_date": "2026-12-15",
     "computed_at": "2026-12-15T09:50:22-05:00",
     "data_through": "2026-12-14",
@@ -810,6 +828,16 @@
     },
     "held_as_of": "2026-12-10",
     "expected_change": true,
-    "state": "Dynamic Mom60 Bunker"
+    "state": "Dynamic Mom60 Bunker",
+    "executed_weights": {
+      "QQQ": 0.0,
+      "TQQQ": 0.0,
+      "SGOV": 0.0,
+      "TLT": 1.0,
+      "GLD": 0.0,
+      "CASH": 0.0
+    },
+    "matches_planned": true,
+    "max_abs_diff": 0.0
   }
 }

@@ -1688,19 +1688,19 @@
     }
   },
   "planned": {
-    "status": "executed",
-    "session_date": "2026-12-17",
-    "computed_at": "2026-12-17T09:50:21-05:00",
-    "data_through": "2026-12-16",
+    "status": "planned",
+    "session_date": "2026-12-18",
+    "computed_at": "2026-12-17T20:30:17-05:00",
+    "data_through": "2026-12-17",
     "clock": "next_session",
     "target_weights": {
       "CASH": 0.0,
       "GLD": 0.0,
-      "QQQ": 0.0,
-      "SGOV": 0.0,
+      "QQQ": 0.585581,
+      "SGOV": 0.414419,
       "TLT": 0.0,
       "TQQQ": 0.0,
-      "UUP": 1.0
+      "UUP": 0.0
     },
     "held_weights": {
       "CASH": 0.0,
@@ -1711,19 +1711,8 @@
       "TQQQ": 0.0,
       "UUP": 1.0
     },
-    "held_as_of": "2026-12-15",
-    "expected_change": false,
-    "state": "Dynamic Mom60 Bunker",
-    "executed_weights": {
-      "QQQ": 0.0,
-      "TQQQ": 0.0,
-      "SGOV": 0.0,
-      "TLT": 0.0,
-      "GLD": 0.0,
-      "UUP": 1.0,
-      "CASH": 0.0
-    },
-    "matches_planned": true,
-    "max_abs_diff": 0.0
+    "held_as_of": "2026-12-16",
+    "expected_change": true,
+    "state": "QQQ Bridge"
   }
 }

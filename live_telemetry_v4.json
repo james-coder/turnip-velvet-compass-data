@@ -1,85 +1,49 @@
 {
   "live_kpis": {
     "deployment_date": "2026-04-21",
-    "current_date": "2026-12-17",
+    "current_date": "2026-12-18",
     "deployment_value": 1.0,
-    "current_value": 1.136019,
-    "oos_return_pct": 13.6,
-    "trading_days": 168
+    "current_value": 1.136518,
+    "oos_return_pct": 13.65,
+    "trading_days": 169
   },
   "current_state": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "rule_name": "algo13_v4_master",
     "weights": {
-      "QQQ": 0.585581,
+      "QQQ": 0.581765,
       "TQQQ": 0.0,
-      "SGOV": 0.414419,
+      "SGOV": 0.418235,
       "TLT": 0.0,
       "GLD": 0.0
     },
-    "qqq_value": 1.037982,
-    "tqqq_value": 0.901267,
+    "qqq_value": 1.054328,
+    "tqqq_value": 0.942735,
     "weight_cash": 0.0,
     "v3_state": null,
     "v4_state": "QQQ Bridge",
-    "dist_brake": true,
+    "dist_brake": false,
     "vxn_brake": false,
     "credit_ok": false,
     "bunker_pick": "NONE",
-    "hy_oas_z": 2.5831716890333936,
-    "vxn_upper_band": 36.84458052422526,
-    "rv10": 0.350823902403096,
-    "ret10": -0.0070965246369911,
-    "standard_target_vol": 0.2482258688407522,
-    "overdrive_target_vol": 0.347516216377053,
+    "hy_oas_z": 2.0467097797520006,
+    "vxn_upper_band": 36.81457427383096,
+    "rv10": 0.3290080228634695,
+    "ret10": 0.0358963368898006,
+    "standard_target_vol": 0.25,
+    "overdrive_target_vol": 0.35,
     "zombie_apocalypse": false,
     "zombie_sgov_dd": 0.0,
-    "zombie_sgov_rv21": 0.0019312035297754,
+    "zombie_sgov_rv21": 0.0019951950731244,
     "shock_guard_enabled": true,
     "shock_trigger": false,
     "shock_cooldown_active": false,
     "shock_action": "target",
-    "shock_strategy_return": 0.0,
+    "shock_strategy_return": 0.0093854722465241,
     "shock_target_tqqq": 0.0,
     "row_source": "live"
   },
   "recent_activity": [
-    {
-      "date": "2026-12-04",
-      "rule_name": "algo13_v4_master",
-      "portfolio_return": 0.000299,
-      "algo13_value": 1.159537,
-      "qqq_value": 1.017794,
-      "tqqq_value": 0.864174,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_cash": 0.0,
-      "v3_state": null,
-      "v4_state": "Dynamic Mom60 Bunker",
-      "dist_brake": true,
-      "vxn_brake": false,
-      "credit_ok": true,
-      "bunker_pick": "SGOV",
-      "hy_oas_z": 1.4992624622181892,
-      "vxn_upper_band": 36.11081566239128,
-      "rv10": 0.5141649917597554,
-      "ret10": 0.0145262309314151,
-      "standard_target_vol": 0.25,
-      "overdrive_target_vol": 0.35,
-      "zombie_apocalypse": false,
-      "zombie_sgov_dd": 0.0,
-      "zombie_sgov_rv21": 0.0019316889311319,
-      "shock_guard_enabled": true,
-      "shock_trigger": false,
-      "shock_cooldown_active": false,
-      "shock_action": "target",
-      "shock_strategy_return": 0.0002986857825566,
-      "shock_target_tqqq": 0.0,
-      "row_source": "live"
-    },
     {
       "date": "2026-12-07",
       "rule_name": "algo13_v4_master",
@@ -404,6 +368,42 @@
       "shock_cooldown_active": false,
       "shock_action": "target",
       "shock_strategy_return": 0.0,
+      "shock_target_tqqq": 0.0,
+      "row_source": "live"
+    },
+    {
+      "date": "2026-12-18",
+      "rule_name": "algo13_v4_master",
+      "portfolio_return": 0.000439,
+      "algo13_value": 1.136518,
+      "qqq_value": 1.054328,
+      "tqqq_value": 0.942735,
+      "weight_qqq": 0.581765,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 0.418235,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_cash": 0.0,
+      "v3_state": null,
+      "v4_state": "QQQ Bridge",
+      "dist_brake": false,
+      "vxn_brake": false,
+      "credit_ok": false,
+      "bunker_pick": "NONE",
+      "hy_oas_z": 2.0467097797520006,
+      "vxn_upper_band": 36.81457427383096,
+      "rv10": 0.3290080228634695,
+      "ret10": 0.0358963368898006,
+      "standard_target_vol": 0.25,
+      "overdrive_target_vol": 0.35,
+      "zombie_apocalypse": false,
+      "zombie_sgov_dd": 0.0,
+      "zombie_sgov_rv21": 0.0019951950731244,
+      "shock_guard_enabled": true,
+      "shock_trigger": false,
+      "shock_cooldown_active": false,
+      "shock_action": "target",
+      "shock_strategy_return": 0.0093854722465241,
       "shock_target_tqqq": 0.0,
       "row_source": "live"
     }
@@ -1985,6 +1985,15 @@
       "held_weights": {
         "weight_tlt": 1.0
       }
+    },
+    {
+      "date": "2026-12-18",
+      "algo13_value": 1.136518,
+      "qqq_value": 1.054328,
+      "tqqq_value": 0.942735,
+      "held_weights": {
+        "weight_sgov": 1.0
+      }
     }
   ],
   "live_curve_metadata": {
@@ -2019,15 +2028,15 @@
     ],
     "return_reconciliation": {
       "source": "Alpaca SIP raw bars and corporate actions checked against adjusted closes",
-      "through": "2026-12-17",
-      "sessions": 168,
+      "through": "2026-12-18",
+      "sessions": 169,
       "actions_on_earned_intervals": {
         "QQQ": {
           "dividends": 2,
           "splits": 0
         },
         "SGOV": {
-          "dividends": 4,
+          "dividends": 5,
           "splits": 0
         },
         "TLT": {
@@ -2049,25 +2058,25 @@
     }
   },
   "audit_status": {
-    "generated_at_utc": "2026-12-18T20:56:49.665648+00:00",
-    "generated_at_local": "2026-12-18T15:56:49.665648-05:00",
+    "generated_at_utc": "2026-12-21T20:55:41.959977+00:00",
+    "generated_at_local": "2026-12-21T15:55:41.959977-05:00",
     "market_timezone": "America/New_York",
     "staleness_cutoff_time_et": "17:30:00",
-    "panel_latest_date": "2026-12-17",
-    "expected_completed_daily_date": "2026-12-17",
-    "oldest_current_daily_date": "2026-12-17",
-    "signal_date": "2026-12-17",
-    "telemetry_current_date": "2026-12-17",
+    "panel_latest_date": "2026-12-18",
+    "expected_completed_daily_date": "2026-12-18",
+    "oldest_current_daily_date": "2026-12-18",
+    "signal_date": "2026-12-18",
+    "telemetry_current_date": "2026-12-18",
     "freshness_status": "current",
     "causality_status": "prior_weight_verified",
     "causality_residual": 0.0,
     "weights_sum": 1.0,
-    "source_commit": "49da1c306a55ba37c600f41eaf1480b716d342ef",
+    "source_commit": "38d2da3082c06e1d28c4fe9e7610ef4a7aceb121",
     "source_tree_dirty": false,
     "warnings": []
   },
   "planned": {
-    "status": "planned",
+    "status": "executed",
     "session_date": "2026-12-21",
     "computed_at": "2026-12-21T09:50:20-05:00",
     "data_through": "2026-12-18",
@@ -2090,6 +2099,16 @@
     },
     "held_as_of": "2026-12-17",
     "expected_change": true,
-    "state": "QQQ Bridge"
+    "state": "QQQ Bridge",
+    "executed_weights": {
+      "QQQ": 0.581765,
+      "TQQQ": 0.0,
+      "SGOV": 0.418235,
+      "TLT": 0.0,
+      "GLD": 0.0,
+      "CASH": 0.0
+    },
+    "matches_planned": true,
+    "max_abs_diff": 0.0
   }
 }

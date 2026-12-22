@@ -6,9 +6,9 @@
     "reason": "shadow_not_wired",
     "detail": "V7.2 is published as a backtest artifact only. live-trader does not currently run a V7.2 shadow emitter, so dashboard clients should show V7.2 as backtest-only.",
     "log_path": "models/experiments/algo13_v72_adaptive_risk_budget_shadow/live_log.csv",
-    "generated_at_utc": "2026-12-21T20:56:09.884601+00:00",
-    "generated_at_local": "2026-12-21T15:56:09.884601-05:00",
-    "source_commit": "38d2da3082c06e1d28c4fe9e7610ef4a7aceb121",
+    "generated_at_utc": "2026-12-22T20:56:16.534502+00:00",
+    "generated_at_local": "2026-12-22T15:56:16.534502-05:00",
+    "source_commit": "2c22e6f2754fd4bc8b766f1cb7e27dae94298c39",
     "source_tree_dirty": false
   },
   "live_kpis": null,

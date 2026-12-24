@@ -1,68 +1,41 @@
 {
   "live_kpis": {
     "deployment_date": "2026-09-24",
-    "current_date": "2026-12-22",
+    "current_date": "2026-12-23",
     "deployment_value": 1.0,
-    "current_value": 0.760751,
-    "oos_return_pct": -23.92,
-    "trading_days": 63
+    "current_value": 0.766277,
+    "oos_return_pct": -23.37,
+    "trading_days": 64
   },
   "current_state": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "rule_name": "algo13_v27_v23_rsi_exit_shadow",
     "weights": {
-      "QQQ": 0.6754,
+      "QQQ": 0.858196,
       "TQQQ": 0.0,
-      "SGOV": 0.3246,
+      "SGOV": 0.141804,
       "TLT": 0.0,
       "GLD": 0.0,
       "DBMF": 0.0
     },
-    "qqq_value": 0.904543,
-    "tqqq_value": 0.662792,
+    "qqq_value": 0.915451,
+    "tqqq_value": 0.686167,
     "weight_dbmf": 0.0,
     "weight_cash": 0.0,
     "v4_state": "QQQ Bridge",
     "bunker_pick": "NONE",
     "v23_tqqq_target": 0.0,
-    "v27_rsi10": 54.35153978617875,
+    "v27_rsi10": 57.85123513874672,
     "v27_exit_active": false,
     "v27_event": "",
     "v27_days_since_trigger": null,
-    "v4_paper_value": 0.790931729985463,
-    "v23_paper_value": 0.7607513991596043,
+    "v4_paper_value": 0.7966763806033722,
+    "v23_paper_value": 0.7662768457052093,
     "v27_vs_v4_pct": -3.81579467375944,
     "v27_vs_v23_pct": 0.0,
     "row_backfilled": false
   },
   "recent_activity": [
-    {
-      "date": "2026-12-09",
-      "rule_name": "algo13_v27_v23_rsi_exit_shadow",
-      "portfolio_return": -0.007876,
-      "algo13_value": 0.782997,
-      "qqq_value": 0.882051,
-      "tqqq_value": 0.625112,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 0.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_dbmf": 1.0,
-      "weight_cash": 0.0,
-      "v4_state": "Dynamic Mom60 Bunker",
-      "bunker_pick": "DBMF",
-      "v23_tqqq_target": 0.0,
-      "v27_rsi10": 44.55393759378869,
-      "v27_exit_active": false,
-      "v27_event": "",
-      "v27_days_since_trigger": null,
-      "v4_paper_value": 0.8145155180114036,
-      "v23_paper_value": 0.7829966756226766,
-      "v27_vs_v4_pct": -3.8696429585133703,
-      "v27_vs_v23_pct": 0.0,
-      "row_backfilled": false
-    },
     {
       "date": "2026-12-10",
       "rule_name": "algo13_v27_v23_rsi_exit_shadow",
@@ -302,6 +275,33 @@
       "v27_days_since_trigger": null,
       "v4_paper_value": 0.790931729985463,
       "v23_paper_value": 0.7607513991596043,
+      "v27_vs_v4_pct": -3.81579467375944,
+      "v27_vs_v23_pct": 0.0,
+      "row_backfilled": false
+    },
+    {
+      "date": "2026-12-23",
+      "rule_name": "algo13_v27_v23_rsi_exit_shadow",
+      "portfolio_return": 0.007263,
+      "algo13_value": 0.766277,
+      "qqq_value": 0.915451,
+      "tqqq_value": 0.686167,
+      "weight_qqq": 0.858196,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 0.141804,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_dbmf": 0.0,
+      "weight_cash": 0.0,
+      "v4_state": "QQQ Bridge",
+      "bunker_pick": "NONE",
+      "v23_tqqq_target": 0.0,
+      "v27_rsi10": 57.85123513874672,
+      "v27_exit_active": false,
+      "v27_event": "",
+      "v27_days_since_trigger": null,
+      "v4_paper_value": 0.7966763806033722,
+      "v23_paper_value": 0.7662768457052093,
       "v27_vs_v4_pct": -3.81579467375944,
       "v27_vs_v23_pct": 0.0,
       "row_backfilled": false
@@ -882,6 +882,16 @@
         "weight_qqq": 0.581765,
         "weight_sgov": 0.418235
       }
+    },
+    {
+      "date": "2026-12-23",
+      "algo13_value": 0.766277,
+      "qqq_value": 0.915451,
+      "tqqq_value": 0.686167,
+      "held_weights": {
+        "weight_qqq": 0.593134,
+        "weight_sgov": 0.406866
+      }
     }
   ],
   "live_curve_metadata": {
@@ -916,7 +926,7 @@
     "rule": "closed if V27 is behind V4 after the shadow's first 12 RSI exits (registered 2026-09-25); the same comparison against V23 is reported alongside"
   },
   "planned": {
-    "status": "planned",
+    "status": "executed",
     "session_date": "2026-12-24",
     "computed_at": "2026-12-24T09:50:22-05:00",
     "data_through": "2026-12-23",
@@ -941,6 +951,17 @@
     },
     "held_as_of": "2026-12-22",
     "expected_change": true,
-    "state": "QQQ Bridge"
+    "state": "QQQ Bridge",
+    "executed_weights": {
+      "QQQ": 0.858196,
+      "TQQQ": 0.0,
+      "SGOV": 0.141804,
+      "TLT": 0.0,
+      "GLD": 0.0,
+      "DBMF": 0.0,
+      "CASH": 0.0
+    },
+    "matches_planned": true,
+    "max_abs_diff": 0.0
   }
 }

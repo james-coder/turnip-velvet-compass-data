@@ -1,25 +1,25 @@
 {
   "live_kpis": {
     "deployment_date": "2026-06-12",
-    "current_date": "2026-12-22",
+    "current_date": "2026-12-23",
     "deployment_value": 1.0,
-    "current_value": 0.878376,
-    "oos_return_pct": -12.16,
-    "trading_days": 134
+    "current_value": 0.884765,
+    "oos_return_pct": -11.52,
+    "trading_days": 135
   },
   "current_state": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "rule_name": "algo13_v21_shadow",
     "weights": {
-      "QQQ": 0.6754,
+      "QQQ": 0.858196,
       "TQQQ": 0.0,
-      "SGOV": 0.3246,
+      "SGOV": 0.141804,
       "TLT": 0.0,
       "GLD": 0.0,
       "UUP": 0.0
     },
-    "qqq_value": 0.931319,
-    "tqqq_value": 0.674772,
+    "qqq_value": 0.94255,
+    "tqqq_value": 0.69857,
     "weight_cash": 0.0,
     "v3_state": null,
     "v4_state": "QQQ Bridge",
@@ -27,62 +27,25 @@
     "vxn_brake": false,
     "credit_ok": true,
     "bunker_pick": "NONE",
-    "hy_oas_z": 1.6228148968721987,
-    "vxn_upper_band": 36.68809779455076,
-    "rv10": 0.3244177253596289,
-    "ret10": 0.031745297563984,
+    "hy_oas_z": 1.6434229027348572,
+    "vxn_upper_band": 36.69031688669009,
+    "rv10": 0.3269297980208341,
+    "ret10": 0.0378668301279596,
     "standard_target_vol": 0.25,
     "overdrive_target_vol": 0.35,
     "zombie_apocalypse": false,
     "zombie_sgov_dd": 0.0,
-    "zombie_sgov_rv21": 0.0021513181350393,
+    "zombie_sgov_rv21": 0.0021667665897874,
     "shock_guard_enabled": true,
     "shock_trigger": false,
     "shock_cooldown_active": false,
     "shock_action": "target",
-    "shock_strategy_return": -0.0076986127241343,
+    "shock_strategy_return": 0.0082419728046193,
     "shock_target_tqqq": 0.0,
     "weight_uup": 0.0,
     "row_source": "live"
   },
   "recent_activity": [
-    {
-      "date": "2026-12-09",
-      "rule_name": "algo13_v21_shadow",
-      "portfolio_return": -0.001026,
-      "algo13_value": 0.867427,
-      "qqq_value": 0.908161,
-      "tqqq_value": 0.636411,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 0.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_uup": 1.0,
-      "weight_cash": 0.0,
-      "v3_state": null,
-      "v4_state": "Dynamic Mom60 Bunker",
-      "dist_brake": true,
-      "vxn_brake": false,
-      "credit_ok": true,
-      "bunker_pick": "UUP",
-      "hy_oas_z": 1.8313717052551868,
-      "vxn_upper_band": 36.40619646712372,
-      "rv10": 0.2414196721503859,
-      "ret10": 0.0244319072245728,
-      "standard_target_vol": 0.25,
-      "overdrive_target_vol": 0.35,
-      "zombie_apocalypse": false,
-      "zombie_sgov_dd": 0.0,
-      "zombie_sgov_rv21": 0.0018023992367612,
-      "shock_guard_enabled": true,
-      "shock_trigger": false,
-      "shock_cooldown_active": false,
-      "shock_action": "target",
-      "shock_strategy_return": -0.0010016694490817,
-      "shock_target_tqqq": 0.0,
-      "row_source": "live"
-    },
     {
       "date": "2026-12-10",
       "rule_name": "algo13_v21_shadow",
@@ -416,6 +379,43 @@
       "shock_cooldown_active": false,
       "shock_action": "target",
       "shock_strategy_return": -0.0076986127241343,
+      "shock_target_tqqq": 0.0,
+      "row_source": "live"
+    },
+    {
+      "date": "2026-12-23",
+      "rule_name": "algo13_v21_shadow",
+      "portfolio_return": 0.007275,
+      "algo13_value": 0.884765,
+      "qqq_value": 0.94255,
+      "tqqq_value": 0.69857,
+      "weight_qqq": 0.858196,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 0.141804,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_uup": 0.0,
+      "weight_cash": 0.0,
+      "v3_state": null,
+      "v4_state": "QQQ Bridge",
+      "dist_brake": false,
+      "vxn_brake": false,
+      "credit_ok": true,
+      "bunker_pick": "NONE",
+      "hy_oas_z": 1.6434229027348572,
+      "vxn_upper_band": 36.69031688669009,
+      "rv10": 0.3269297980208341,
+      "ret10": 0.0378668301279596,
+      "standard_target_vol": 0.25,
+      "overdrive_target_vol": 0.35,
+      "zombie_apocalypse": false,
+      "zombie_sgov_dd": 0.0,
+      "zombie_sgov_rv21": 0.0021667665897874,
+      "shock_guard_enabled": true,
+      "shock_trigger": false,
+      "shock_cooldown_active": false,
+      "shock_action": "target",
+      "shock_strategy_return": 0.0082419728046193,
       "shock_target_tqqq": 0.0,
       "row_source": "live"
     }
@@ -1691,6 +1691,16 @@
         "weight_qqq": 0.581765,
         "weight_sgov": 0.418235
       }
+    },
+    {
+      "date": "2026-12-23",
+      "algo13_value": 0.884765,
+      "qqq_value": 0.94255,
+      "tqqq_value": 0.69857,
+      "held_weights": {
+        "weight_qqq": 0.593134,
+        "weight_sgov": 0.406866
+      }
     }
   ],
   "live_curve_metadata": {
@@ -1726,7 +1736,7 @@
     }
   },
   "planned": {
-    "status": "planned",
+    "status": "executed",
     "session_date": "2026-12-24",
     "computed_at": "2026-12-24T09:50:22-05:00",
     "data_through": "2026-12-23",
@@ -1751,6 +1761,17 @@
     },
     "held_as_of": "2026-12-22",
     "expected_change": true,
-    "state": "QQQ Bridge"
+    "state": "QQQ Bridge",
+    "executed_weights": {
+      "QQQ": 0.858196,
+      "TQQQ": 0.0,
+      "SGOV": 0.141804,
+      "TLT": 0.0,
+      "GLD": 0.0,
+      "UUP": 0.0,
+      "CASH": 0.0
+    },
+    "matches_planned": true,
+    "max_abs_diff": 0.0
   }
 }

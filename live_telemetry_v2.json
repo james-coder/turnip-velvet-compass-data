@@ -15,8 +15,8 @@
       "TQQQ": 0.0,
       "SGOV": 1.0
     },
-    "qqq_value": 1.098842,
-    "tqqq_value": 1.000639,
+    "qqq_value": 1.096908,
+    "tqqq_value": 0.994706,
     "weight_cash": 0.0,
     "v3_state": null,
     "dist_brake": false,
@@ -296,8 +296,8 @@
       "rule_name": "algo13_v2_no_hy",
       "portfolio_return": 0.000399,
       "algo13_value": 0.860773,
-      "qqq_value": 1.098842,
-      "tqqq_value": 1.000639,
+      "qqq_value": 1.096908,
+      "tqqq_value": 0.994706,
       "weight_qqq": 0.0,
       "weight_tqqq": 0.0,
       "weight_sgov": 1.0,
@@ -317,8 +317,7 @@
       "ret10": null,
       "standard_target_vol": null,
       "overdrive_target_vol": null,
-      "row_source": "live",
-      "provisional": true
+      "row_source": "live"
     }
   ],
   "live_equity_curve": [
@@ -2775,9 +2774,8 @@
     {
       "date": "2026-12-24",
       "algo13_value": 0.860773,
-      "qqq_value": 1.098842,
-      "tqqq_value": 1.000639,
-      "provisional": true,
+      "qqq_value": 1.096908,
+      "tqqq_value": 0.994706,
       "held_weights": {
         "weight_sgov": 1.0
       }
@@ -2804,9 +2802,7 @@
       "2026-11-27",
       "2026-12-14"
     ],
-    "provisional_dates": [
-      "2026-12-24"
-    ],
+    "provisional_dates": [],
     "unpriced_dates": [],
     "held_weights": "per live_equity_curve date: the sleeve weights held over that session (the ones that earn its close-to-close return; zero sleeves omitted, any unallocated remainder shown as weight_cash, which earns 0); absent where they are not in the source (nothing held yet on the first curve date)",
     "pre_execution_log_dates_omitted": [

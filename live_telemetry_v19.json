@@ -2263,12 +2263,12 @@
     }
   },
   "audit_status": {
-    "generated_at_utc": "2026-12-24T20:46:00.925345+00:00",
-    "generated_at_local": "2026-12-24T15:46:00.925345-05:00",
+    "generated_at_utc": "2026-12-25T20:45:59.687294+00:00",
+    "generated_at_local": "2026-12-25T15:45:59.687294-05:00",
     "market_timezone": "America/New_York",
     "staleness_cutoff_time_et": "17:30:00",
     "panel_latest_date": "2026-12-23",
-    "expected_completed_daily_date": "2026-12-23",
+    "expected_completed_daily_date": "2026-12-24",
     "oldest_current_daily_date": "2026-12-23",
     "signal_date": "2026-12-23",
     "telemetry_current_date": "2026-12-23",
@@ -2276,7 +2276,7 @@
     "causality_status": "prior_weight_verified",
     "causality_residual": 0.0,
     "weights_sum": 1.0,
-    "source_commit": "b2eabcbdef262f5130af68ece03bd2c1041e2100",
+    "source_commit": "b754a7692471da3c3bebb31b628597c20c7455c5",
     "source_tree_dirty": false,
     "warnings": []
   },

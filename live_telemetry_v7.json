@@ -6,8 +6,8 @@
     "reason": "shadow_log_missing",
     "detail": "V7 shadow live_log.csv is unavailable. The shadow runner did not emit a fresh V7 signal, so dashboard clients should show V7 as backtest-only.",
     "log_path": "models/experiments/algo13_v7_ml_overlay_trial42_shadow/live_log.csv",
-    "generated_at_utc": "2026-12-25T20:45:40.516242+00:00",
-    "generated_at_local": "2026-12-25T15:45:40.516242-05:00",
+    "generated_at_utc": "2026-12-28T20:55:57.325729+00:00",
+    "generated_at_local": "2026-12-28T15:55:57.325729-05:00",
     "source_commit": "b754a7692471da3c3bebb31b628597c20c7455c5",
     "source_tree_dirty": false
   },

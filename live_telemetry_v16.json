@@ -2713,39 +2713,29 @@
     "ledger_path": "artifacts/algo13_v16_execution_shadow_ledger.csv"
   },
   "planned": {
-    "status": "executed",
-    "session_date": "2026-12-28",
-    "computed_at": "2026-12-28T09:50:18-05:00",
-    "data_through": "2026-12-24",
+    "status": "planned",
+    "session_date": "2026-12-29",
+    "computed_at": "2026-12-28T20:30:18-05:00",
+    "data_through": "2026-12-28",
     "clock": "next_session",
     "target_weights": {
       "CASH": 0.0,
       "GLD": 0.0,
-      "QQQ": 0.890522,
-      "SGOV": 0.109478,
+      "QQQ": 0.894295,
+      "SGOV": 0.105705,
       "TLT": 0.0,
       "TQQQ": 0.0
     },
     "held_weights": {
       "CASH": 0.0,
       "GLD": 0.0,
-      "QQQ": 0.858196,
-      "SGOV": 0.141804,
+      "QQQ": 0.890522,
+      "SGOV": 0.109478,
       "TLT": 0.0,
       "TQQQ": 0.0
     },
-    "held_as_of": "2026-12-23",
+    "held_as_of": "2026-12-24",
     "expected_change": true,
-    "state": "QQQ Bridge",
-    "executed_weights": {
-      "QQQ": 0.890522,
-      "TQQQ": 0.0,
-      "SGOV": 0.109478,
-      "TLT": 0.0,
-      "GLD": 0.0,
-      "CASH": 0.0
-    },
-    "matches_planned": true,
-    "max_abs_diff": 0.0
+    "state": "QQQ Bridge"
   }
 }

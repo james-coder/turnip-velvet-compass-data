@@ -1,59 +1,36 @@
 {
   "live_kpis": {
     "deployment_date": "2026-09-24",
-    "current_date": "2026-12-24",
+    "current_date": "2026-12-28",
     "deployment_value": 1.0,
-    "current_value": 0.799558,
-    "oos_return_pct": -20.04,
-    "trading_days": 65
+    "current_value": 0.797225,
+    "oos_return_pct": -20.28,
+    "trading_days": 66
   },
   "current_state": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "rule_name": "algo13_v26_rsi_exit_shadow",
     "weights": {
-      "QQQ": 0.890522,
+      "QQQ": 0.894295,
       "TQQQ": 0.0,
-      "SGOV": 0.109478,
+      "SGOV": 0.105705,
       "TLT": 0.0,
       "GLD": 0.0
     },
-    "qqq_value": 0.92029,
-    "tqqq_value": 0.696002,
+    "qqq_value": 0.917357,
+    "tqqq_value": 0.689871,
     "weight_cash": 0.0,
     "v4_state": "QQQ Bridge",
     "v4_tqqq_target": 0.0,
-    "v26_rsi10": 59.30968753672765,
+    "v26_rsi10": 57.92147793465581,
     "v26_exit_active": false,
     "v26_event": "",
-    "v26_days_since_trigger": 144,
-    "v4_paper_value": 0.799558209100597,
+    "v26_days_since_trigger": 145,
+    "v4_paper_value": 0.7972250413728215,
     "v26_vs_v4_pct": 0.0,
     "row_backfilled": false
   },
   "recent_activity": [
-    {
-      "date": "2026-12-11",
-      "rule_name": "algo13_v26_rsi_exit_shadow",
-      "portfolio_return": 0.000498,
-      "algo13_value": 0.815002,
-      "qqq_value": 0.864344,
-      "tqqq_value": 0.584366,
-      "weight_qqq": 0.0,
-      "weight_tqqq": 0.0,
-      "weight_sgov": 1.0,
-      "weight_tlt": 0.0,
-      "weight_gld": 0.0,
-      "weight_cash": 0.0,
-      "v4_state": "Dynamic Mom60 Bunker",
-      "v4_tqqq_target": 0.0,
-      "v26_rsi10": 40.56334911122404,
-      "v26_exit_active": false,
-      "v26_event": "",
-      "v26_days_since_trigger": 135,
-      "v4_paper_value": 0.8150018443232823,
-      "v26_vs_v4_pct": 0.0,
-      "row_backfilled": true
-    },
     {
       "date": "2026-12-14",
       "rule_name": "algo13_v26_rsi_exit_shadow",
@@ -258,6 +235,29 @@
       "v26_event": "",
       "v26_days_since_trigger": 144,
       "v4_paper_value": 0.799558209100597,
+      "v26_vs_v4_pct": 0.0,
+      "row_backfilled": false
+    },
+    {
+      "date": "2026-12-28",
+      "rule_name": "algo13_v26_rsi_exit_shadow",
+      "portfolio_return": -0.002918,
+      "algo13_value": 0.797225,
+      "qqq_value": 0.917357,
+      "tqqq_value": 0.689871,
+      "weight_qqq": 0.894295,
+      "weight_tqqq": 0.0,
+      "weight_sgov": 0.105705,
+      "weight_tlt": 0.0,
+      "weight_gld": 0.0,
+      "weight_cash": 0.0,
+      "v4_state": "QQQ Bridge",
+      "v4_tqqq_target": 0.0,
+      "v26_rsi10": 57.92147793465581,
+      "v26_exit_active": false,
+      "v26_event": "",
+      "v26_days_since_trigger": 145,
+      "v4_paper_value": 0.7972250413728215,
       "v26_vs_v4_pct": 0.0,
       "row_backfilled": false
     }
@@ -857,6 +857,16 @@
         "weight_qqq": 0.6754,
         "weight_sgov": 0.3246
       }
+    },
+    {
+      "date": "2026-12-28",
+      "algo13_value": 0.797225,
+      "qqq_value": 0.917357,
+      "tqqq_value": 0.689871,
+      "held_weights": {
+        "weight_qqq": 0.858196,
+        "weight_sgov": 0.141804
+      }
     }
   ],
   "live_curve_metadata": {
@@ -881,7 +891,7 @@
     "rule": "closed if V26 is behind V4 after the shadow's first 12 RSI exits (registered 2026-09-25)"
   },
   "planned": {
-    "status": "planned",
+    "status": "executed",
     "session_date": "2026-12-29",
     "computed_at": "2026-12-29T09:50:18-05:00",
     "data_through": "2026-12-28",
@@ -904,6 +914,16 @@
     },
     "held_as_of": "2026-12-24",
     "expected_change": true,
-    "state": "QQQ Bridge"
+    "state": "QQQ Bridge",
+    "executed_weights": {
+      "QQQ": 0.894295,
+      "TQQQ": 0.0,
+      "SGOV": 0.105705,
+      "TLT": 0.0,
+      "GLD": 0.0,
+      "CASH": 0.0
+    },
+    "matches_planned": true,
+    "max_abs_diff": 0.0
   }
 }

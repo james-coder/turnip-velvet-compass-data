@@ -2311,17 +2311,17 @@
     "live_shadow_min_rebalances": 10
   },
   "planned": {
-    "status": "executed",
-    "session_date": "2026-12-29",
-    "computed_at": "2026-12-29T09:50:18-05:00",
-    "data_through": "2026-12-28",
+    "status": "planned",
+    "session_date": "2026-12-30",
+    "computed_at": "2026-12-29T20:30:18-05:00",
+    "data_through": "2026-12-29",
     "clock": "next_session",
     "target_weights": {
       "CASH": 0.0,
       "GLD": 0.0,
       "QID": 0.0,
-      "QQQ": 0.894295,
-      "SGOV": 0.105705,
+      "QQQ": 0.931735,
+      "SGOV": 0.068265,
       "TLT": 0.0,
       "TQQQ": 0.0
     },
@@ -2329,24 +2329,13 @@
       "CASH": 0.0,
       "GLD": 0.0,
       "QID": 0.0,
-      "QQQ": 0.890522,
-      "SGOV": 0.109478,
+      "QQQ": 0.894295,
+      "SGOV": 0.105705,
       "TLT": 0.0,
       "TQQQ": 0.0
     },
-    "held_as_of": "2026-12-24",
+    "held_as_of": "2026-12-28",
     "expected_change": true,
-    "state": "QQQ Bridge",
-    "executed_weights": {
-      "QQQ": 0.894295,
-      "TQQQ": 0.0,
-      "SGOV": 0.105705,
-      "TLT": 0.0,
-      "GLD": 0.0,
-      "QID": 0.0,
-      "CASH": 0.0
-    },
-    "matches_planned": true,
-    "max_abs_diff": 0.0
+    "state": "QQQ Bridge"
   }
 }

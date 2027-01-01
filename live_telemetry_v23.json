@@ -1647,26 +1647,26 @@
     "sleeves": {
       "TLT": {
         "available": true,
-        "asof": "2026-12-30",
-        "mom60": 0.039386,
+        "asof": "2026-12-31",
+        "mom60": 0.018994,
         "trend_ok": false
       },
       "GLD": {
         "available": true,
-        "asof": "2026-12-30",
-        "mom60": -0.151021,
+        "asof": "2026-12-31",
+        "mom60": -0.144898,
         "trend_ok": false
       },
       "DBMF": {
         "available": true,
-        "asof": "2026-12-30",
-        "mom60": -0.048362,
+        "asof": "2026-12-31",
+        "mom60": -0.038486,
         "trend_ok": true
       },
       "KMLM": {
         "available": true,
-        "asof": "2026-12-30",
-        "mom60": -0.054099,
+        "asof": "2026-12-31",
+        "mom60": -0.049213,
         "trend_ok": true
       }
     },
